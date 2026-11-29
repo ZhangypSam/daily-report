@@ -11963,5 +11963,167 @@
         }
       ]
     }
+  ],
+  "2026-11-29": [
+    {
+      "title": "1. Simon Willison 分享代码驱动插图实践，强调可编辑性",
+      "keywords": [
+        "代码插图",
+        "SVG",
+        "可编辑性"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Simon Willison’s Weblog",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+          "author": "Simon Willison",
+          "published": "2026-11-28 17:45:40 UTC"
+        }
+      ]
+    },
+    {
+      "title": "2. Heretic 维护者宣布退出维护，仓库转为只读归档",
+      "keywords": [
+        "Heretic",
+        "开源维护",
+        "仓库归档"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub／p-e-w/heretic",
+          "url": "https://github.com/p-e-w/heretic/issues/601",
+          "author": "p-e-w（Philipp Emanuel Weidmann）",
+          "posted": "2026-11-28 10:21:18 UTC"
+        }
+      ]
+    },
+    {
+      "title": "3. 新刊发观察：澎湃梳理冯骥对 AI 与文娱分配的判断",
+      "keywords": [
+        "冯骥",
+        "文娱产业",
+        "内容分发"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34584616",
+          "author": "澎湃科技",
+          "published": "2026-11-28 21:42:06 +08:00",
+          "section": "科学城邦"
+        }
+      ]
+    },
+    {
+      "title": "4. 澎湃走访 RSI 创业者：融资叙事之外仍需验证投入产出",
+      "keywords": [
+        "RSI",
+        "创业融资",
+        "投入产出"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34565636",
+          "author": "喻琰",
+          "published": "2026-11-28 10:49:11 +08:00",
+          "section": "科创101"
+        }
+      ]
+    },
+    {
+      "title": "5. 新华财经观察具身智能商业化：出货之外还要验证持续作业",
+      "keywords": [
+        "具身智能",
+        "数据采集",
+        "商业化"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "中国金融信息网／新华财经",
+          "url": "https://www.cnfin.com/yw-lb/detail/20261128/4501685_1.html",
+          "author": "王淑娟",
+          "published": "2026-11-28 13:08:19（页面未标时区）",
+          "section": "要闻"
+        }
+      ]
+    },
+    {
+      "title": "6. 新华财经报道纽约期金27日上涨，明确为2027年2月合约",
+      "keywords": [
+        "黄金期货",
+        "纽约市场",
+        "合约口径"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "中国金融信息网／新华财经",
+          "url": "https://www.cnfin.com/dz-lb/detail/20261128/4501648_1.html",
+          "author": "徐静",
+          "published": "2026-11-28 10:05:11（页面未标时区）",
+          "section": "大宗"
+        }
+      ]
+    },
+    {
+      "title": "7. 欧盟与欧元区11月经济景气指数回落，行业表现分化",
+      "keywords": [
+        "欧盟",
+        "经济景气",
+        "行业信心"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "中国金融信息网／新华财经",
+          "url": "https://www.cnfin.com/hs-lb/detail/20261128/4501650_1.html",
+          "author": "黄晓兰",
+          "published": "2026-11-28 10:20:09（页面未标时区）",
+          "section": "汇市"
+        }
+      ]
+    },
+    {
+      "title": "8. 标普将法国评级展望调至负面，主权评级维持不变",
+      "keywords": [
+        "法国",
+        "信用评级",
+        "财政赤字"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "中国金融信息网／新华社",
+          "url": "https://www.cnfin.com/yw-lb/detail/20261128/4501670_1.html",
+          "author": "崔可欣",
+          "published": "2026-11-28 11:44:45（页面未标时区）",
+          "section": "要闻"
+        }
+      ]
+    },
+    {
+      "title": "9. 新华社调研冰雪消费：南方客源与配套服务成为观察重点",
+      "keywords": [
+        "冰雪经济",
+        "旅游消费",
+        "服务供给"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华网／新华社",
+          "url": "https://imgs.news.cn/fortune/20261128/d556ae4533024e04b14d689e86a3461e/c.html",
+          "author": "王帆、杨思琪、孙哲",
+          "published": "2026-11-28 18:17:41（页面未标时区）",
+          "section": "财经"
+        }
+      ]
+    }
   ]
 }
