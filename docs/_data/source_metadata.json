@@ -12125,5 +12125,160 @@
         }
       ]
     }
+  ],
+  "2026-11-30": [
+    {
+      "title": "1. Simon Willison：编码代理普及后，工程判断仍是关键",
+      "keywords": [
+        "编码代理",
+        "工程判断",
+        "软件质量"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Simon Willison’s Weblog",
+          "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+          "author": "Simon Willison",
+          "published": "2026-11-29 23:58:09 UTC"
+        }
+      ]
+    },
+    {
+      "title": "2. 证券日报报道鸿蒙7引入性能 AI 模型，资源调度转向主动供给",
+      "keywords": [
+        "鸿蒙7",
+        "性能模型",
+        "资源调度"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "证券日报之声／新浪财经",
+          "url": "https://cj.sina.com.cn/articles/view/2311077472/89c03e6002002qtz3",
+          "author": "贾丽",
+          "published": "2026-11-29 19:19（页面未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "3. 物理 AI 算力订单浮现，商业验证仍落在稳定作业与成本",
+      "keywords": [
+        "物理AI",
+        "算力服务",
+        "商业验证"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "财联社",
+          "url": "https://api3.cls.cn/share/article/2547507?app=stib&os=ios&sv=204BZ3",
+          "author": "付静",
+          "published": "2026-11-29（原文日期；未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "4. 新华财经观察地下管网 AI 应用：检测、诊断与运维需要闭环",
+      "keywords": [
+        "地下管网",
+        "智能检测",
+        "运维服务"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "中国金融信息网／新华财经",
+          "url": "https://m.cnfin.com/yw-lb//zixun/20261129/4501814_1.html",
+          "author": "高婷",
+          "published": "2026-11-29 09:06（页面未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "5. 基金经理讨论黄金定价：利率、流动性与长期买盘需分别观察",
+      "keywords": [
+        "黄金",
+        "实际利率",
+        "流动性"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "中国基金报",
+          "url": "https://www.chnfund.com/article/AR3e448134-ca2b-937d-3f50-3a2537980c96",
+          "author": "方丽、孙晓辉",
+          "published": "2026-11-29 15:26（页面未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "6. 瑞士公投通过放宽武器出口规定，支持率为54.3%",
+      "keywords": [
+        "瑞士公投",
+        "武器出口",
+        "中立政策"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "SWI swissinfo.ch",
+          "url": "https://www.swissinfo.ch/chi/%E7%91%9E%E5%A3%AB%E6%B0%91%E4%B8%BB/%E7%91%9E%E5%A3%AB%E9%80%89%E6%B0%91%E5%90%8C%E6%84%8F%E6%94%BE%E5%AE%BD%E5%86%9B%E7%81%AB%E5%87%BA%E5%8F%A3%E8%A7%84%E5%AE%9A/92457780",
+          "author": "杨煦冬／dh（编译）",
+          "published": "2026-11-29 16:57:26 +01:00"
+        }
+      ]
+    },
+    {
+      "title": "7. 金融稳定报告解读：银行风险评估须区分数量与资产占比",
+      "keywords": [
+        "金融稳定",
+        "银行评级",
+        "风险管理"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "人民网／人民日报海外版",
+          "url": "https://finance.people.com.cn/n1/2026/1130/c1004-40842522.html",
+          "author": "徐佩玉",
+          "published": "2026-11-30 06:16（页面未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "8. 新华财经报道德国储气率降至54.5%，战略储备仍属建设计划",
+      "keywords": [
+        "德国天然气",
+        "储气率",
+        "能源储备"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "中国金融信息网／新华社",
+          "url": "https://www.cnfin.com/dz-lb/detail/20261130/4501885_1.html",
+          "author": "林芮竹",
+          "published": "2026-11-30（原文日期；未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "9. “欧佩克+”七国强调航线安全，后续产量安排仍待评估",
+      "keywords": [
+        "欧佩克+",
+        "能源供应",
+        "海上运输"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华网／新华社",
+          "url": "https://www.xinhuanet.com/20261130/c91ecb29d94340dba99f766dcb3e236c/c.html",
+          "author": "孟凡宇",
+          "published": "2026-11-30 04:31:24（页面未标时区）"
+        }
+      ]
+    }
   ]
 }
