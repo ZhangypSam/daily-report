@@ -12280,5 +12280,283 @@
         }
       ]
     }
+  ],
+  "2026-12-01": [
+    {
+      "title": "1. Week Progress：用时间进度对照 Claude 每周额度",
+      "keywords": [
+        "Claude",
+        "额度管理",
+        "进度可视化"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Simon Willison’s Weblog",
+          "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+          "published": "2026-11-30 19:57:27 UTC（原站 feed）",
+          "author": "Simon Willison",
+          "section": "Tool"
+        }
+      ]
+    },
+    {
+      "title": "2. Claude Mythos 5.2 向通过验证的 AWS GovCloud 防御团队开放",
+      "keywords": [
+        "Mythos",
+        "GovCloud",
+        "漏洞修复"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Anthropic / Claude",
+          "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+          "published": "2026-11-30（原文仅日期，未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "3. 四种 Agent Harness 的原始代码导读：相同模型也会形成不同代理",
+      "keywords": [
+        "智能体框架",
+        "代码导读",
+        "版本快照"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Exploring Language Models",
+          "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+          "published": "2026-11-30 16:33:33.687 UTC（原页 time 字段）",
+          "author": "Maarten Grootendorst"
+        }
+      ]
+    },
+    {
+      "title": "4. Antigravity 撤回自定义代理的较高配额扣减规则",
+      "keywords": [
+        "Antigravity",
+        "自定义代理",
+        "配额回退"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub · google-antigravity/antigravity-cli",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+          "published": "2026-11-30（协作者回复日期，未标时区）",
+          "author": "yaoshengzhe（仓库标注 Collaborator）",
+          "section": "Issues #1890"
+        }
+      ]
+    },
+    {
+      "title": "5. Anthropic CEO：下一代模型预训练至少推迟六周",
+      "keywords": [
+        "Anthropic",
+        "预训练",
+        "安全评估"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Dario Amodei",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "published": "2026-11-30（原页 time 字段；正文标 November 2026，未标时区）",
+          "author": "Dario Amodei"
+        }
+      ]
+    },
+    {
+      "title": "6. OpenAI 提议以共同能力门槛和安全保障约束超级智能进展",
+      "keywords": [
+        "OpenAI",
+        "能力门槛",
+        "可监测性"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "OpenAI",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+          "published": "2026-11-30（正文日期，未标时区）",
+          "author": "Sam Altman、Greg Brockman、OpenAI",
+          "section": "Company"
+        }
+      ]
+    },
+    {
+      "title": "7. CIRG 初评 Anthropic 格密码结果：现行标准尚未面临实用攻破",
+      "keywords": [
+        "格密码",
+        "后量子密码",
+        "量子算法"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "CIRG",
+          "url": "https://cirg.org/statements/1/?dedupe",
+          "published": "2026-11-30（原页 time 字段，未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "8. 苹果与新闻出版商达成 Siri AI 内容商业合作",
+      "keywords": [
+        "Siri AI",
+        "内容授权",
+        "商业合作"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Apple Newsroom",
+          "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+          "published": "2026-11-30（原文仅日期，未标时区）",
+          "section": "Newsroom / Quick Read"
+        }
+      ]
+    },
+    {
+      "title": "9. 第一财经：OpenRouter 调用量增长与收入能力需分开看",
+      "keywords": [
+        "OpenRouter",
+        "Token调用",
+        "商业化"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "第一财经",
+          "url": "https://www.yicai.com/news/103459685.html",
+          "published": "2026-11-30 13:38:50（页面未标时区；频道线索在采集窗口内）",
+          "author": "刘晓洁",
+          "section": "科技"
+        }
+      ]
+    },
+    {
+      "title": "10. Hardshell 宣布完成500万美元种子轮，聚焦企业 AI 数据安全",
+      "keywords": [
+        "种子融资",
+        "企业AI",
+        "数据安全"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Hardshell",
+          "url": "https://hardshell.ai/posts/hardshell-raises-5m-seed-round",
+          "published": "2026-11-30（原文仅日期，未标时区）",
+          "author": "Hardshell",
+          "section": "Press Release"
+        }
+      ]
+    },
+    {
+      "title": "11. 财联社：现货黄金盘中反弹，受访者仍区分修复与反转",
+      "keywords": [
+        "现货黄金",
+        "价格波动",
+        "风险判断"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "财联社",
+          "url": "https://www.cls.cn/detail/2548509",
+          "published": "2026-11-30 18:48（页面未标时区；RSS 为10:48 UTC）",
+          "author": "曹韵仪",
+          "section": "大金融"
+        }
+      ]
+    },
+    {
+      "title": "12. 新华社：桑切斯辞去党内职务，西班牙组阁仍待推进",
+      "keywords": [
+        "西班牙",
+        "议会选举",
+        "组阁"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华网 / 新华社",
+          "url": "https://www3.xinhuanet.com/world/20261130/e7be48fe0e984e7da189e0da6ec6c687/c.html",
+          "published": "2026-11-30 22:27:18（页面未标时区；RSS 为14:27:18 UTC）",
+          "author": "陈雨峥、席玥",
+          "section": "国际"
+        }
+      ]
+    },
+    {
+      "title": "13. 中国宣布对部分腿式机器人相关物项实施出口管制",
+      "keywords": [
+        "腿式机器人",
+        "出口管制",
+        "许可审查"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华网 / 新华社",
+          "url": "https://www.news.cn/fortune/20261130/b5e6ada4ad54476bb917581e872cefb8/c.html",
+          "published": "2026-11-30 21:23:53（页面未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "14. 新华社：杜特尔特在国际刑事法院出庭并表示不认罪",
+      "keywords": [
+        "杜特尔特",
+        "国际刑事法院",
+        "不认罪答辩"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华网 / 新华社",
+          "url": "https://www.xinhuanet.com/world/20261130/b545741e05574da7945a4d6f80f24f96/c.html",
+          "published": "2026-11-30 17:25:28（页面未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "15. 中国—东盟自贸区3.0版将生效，合作关注标准与认证衔接",
+      "keywords": [
+        "中国东盟",
+        "自贸区",
+        "标准互认"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华网 / 新华社",
+          "url": "https://www.xinhuanet.com/fortune/20261130/f56f8e8df7634f988962262a078d9ebc/c.html",
+          "published": "2026-11-30 20:21:05（页面未标时区；RSS 为12:21:05 UTC）",
+          "author": "黄耀滕"
+        }
+      ]
+    },
+    {
+      "title": "16. 新华财经：伊拉克寻求提高2027年原油产量配额",
+      "keywords": [
+        "伊拉克",
+        "欧佩克",
+        "原油配额"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华财经 / 中国金融信息网",
+          "url": "https://www.cnfin.com/yw-lb/detail/20261201/4502468_1.html",
+          "published": "2026-12-01（原页日期，未标时区）；事件为11月30日",
+          "author": "林芮竹",
+          "section": "环球财经"
+        }
+      ]
+    }
   ]
 }
