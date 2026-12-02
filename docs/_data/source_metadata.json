@@ -12558,5 +12558,186 @@
         }
       ]
     }
+  ],
+  "2026-12-02": [
+    {
+      "title": "1. Draftmux：把代理草稿交给可预览的编辑器",
+      "keywords": [
+        "代理写作",
+        "人工编辑",
+        "Draftmux"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Draftmux",
+          "url": "https://draftmux.raine.dev/"
+        },
+        {
+          "role": "作者展示帖",
+          "site": "Hacker News 作者展示帖",
+          "url": "https://news.ycombinator.com/item?id=50713581",
+          "posted": "2026-12-01 11:29:50 UTC（作者在 Hacker News 展示帖时间；官网未标产品发布日期）",
+          "author": "rane"
+        }
+      ]
+    },
+    {
+      "title": "2. DeepSeek 公布昇腾推理代码，DeepInfer 开源边界仍需看清",
+      "keywords": [
+        "DeepInfer",
+        "昇腾",
+        "推理部署"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "DeepSeek 官方仓库",
+          "url": "https://github.com/deepseek-ai/DeepInfer"
+        },
+        {
+          "role": "辅来源",
+          "site": "新京报",
+          "url": "https://www.bjnews.com.cn/detail/1796135035129958.html",
+          "published": "2026-12-01 22:32（新京报页面时间，未标时区；报道指向当日公告）",
+          "author": "张晓慧",
+          "section": "贝壳财经"
+        }
+      ]
+    },
+    {
+      "title": "3. Google 发布 CellGemma，用细胞响应预测筛选研究方向",
+      "keywords": [
+        "CellGemma",
+        "细胞预测",
+        "科研模型"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Google DeepMind",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+          "published": "2026-12-01 17:00 UTC（原文结构化发布时间）",
+          "author": "Shekoofeh Azizi、Joelle Barral"
+        }
+      ]
+    },
+    {
+      "title": "4. 英伟达与 SpaceX 宣布联合设计轨道计算架构",
+      "keywords": [
+        "英伟达",
+        "SpaceX",
+        "轨道计算"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "NVIDIA Newsroom",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "published": "2026-12-01（英伟达公告日期，未标具体时刻及时区）",
+          "section": "Press Releases"
+        }
+      ]
+    },
+    {
+      "title": "5. 韩联社：韩国“全民 AI”计划12月15日推出",
+      "keywords": [
+        "韩国",
+        "全民AI",
+        "公共服务"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "韩联社",
+          "url": "https://www.yna.co.kr/view/AKR20261201099700017",
+          "published": "2026-12-01 12:04:34 +09:00（韩联社原文元数据）",
+          "author": "조승한"
+        }
+      ]
+    },
+    {
+      "title": "6. Amazon Ergo 公布开放权重与按 Token 收费方案",
+      "keywords": [
+        "Amazon Ergo",
+        "开放权重",
+        "推理成本"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Amazon Frontier Model Research",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "published": "2026-12-01 17:45:05 UTC（亚马逊原文发布时间）"
+        }
+      ]
+    },
+    {
+      "title": "7. 中新经纬采访：黄金反弹仍需区分技术修复与趋势改变",
+      "keywords": [
+        "黄金",
+        "技术反弹",
+        "原创采访"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "中新经纬",
+          "url": "https://www.jwview.com/jingwei/html/12-01/699082.shtml",
+          "published": "2026-12-01 16:08:05（中新经纬页面时间，未标时区）",
+          "section": "宅男财经"
+        }
+      ]
+    },
+    {
+      "title": "8. 中国宣布对法国等49国延长单方面免签至2028年底",
+      "keywords": [
+        "免签",
+        "人员往来",
+        "外交公告"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "中国领事服务网",
+          "url": "https://cs.mfa.gov.cn/zyxx/202612/t20261201_12070696.html",
+          "published": "2026-12-01 15:10（中国领事服务网页面时间，未标时区）",
+          "section": "重要消息"
+        }
+      ]
+    },
+    {
+      "title": "9. 新华社图文确认习近平与金正恩在北京会谈",
+      "keywords": [
+        "中朝关系",
+        "北京会谈",
+        "国事访问"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华网／新华社",
+          "url": "https://www.xinhuanet.com/politics/leaders/20261201/ba7136a570f7428f85eb19b4ead389f8/c.html",
+          "published": "2026-12-01 23:18:39（新华网页面时间，未标时区；事件为当日下午）",
+          "section": "时政"
+        }
+      ]
+    },
+    {
+      "title": "10. 伯克希尔公告：名誉董事长巴菲特去世，享年96岁",
+      "keywords": [
+        "巴菲特",
+        "伯克希尔",
+        "公司公告"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Berkshire Hathaway／Business Wire",
+          "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus",
+          "published": "2026-12-01 23:01 UTC（Business Wire 原文结构化发布时间）"
+        }
+      ]
+    }
   ]
 }
