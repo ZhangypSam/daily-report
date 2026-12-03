@@ -12739,5 +12739,146 @@
         }
       ]
     }
+  ],
+  "2026-12-03": [
+    {
+      "title": "1. OpenAI 将 dots 扩展至全球 ChatGPT Plus",
+      "keywords": [
+        "智能助手",
+        "ChatGPT",
+        "应用连接"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "OpenAI",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "published": "2026-12-02（原文仅日期，未注明时区）",
+          "section": "Product"
+        }
+      ]
+    },
+    {
+      "title": "2. NSA 建议国家安全系统加快向后量子密码迁移",
+      "keywords": [
+        "后量子密码",
+        "系统迁移",
+        "安全公告"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "美国国家安全局",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "published": "2026-12-02（原文仅日期，未注明时区）",
+          "section": "Press Release"
+        }
+      ]
+    },
+    {
+      "title": "3. WireGuard 作者开始研究 v2 协议与后量子迁移",
+      "keywords": [
+        "WireGuard",
+        "后量子",
+        "协议演进"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "WireGuard 邮件列表",
+          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+          "published": "2026-12-02 21:05:49 UTC",
+          "author": "Jason A. Donenfeld",
+          "section": "WireGuard mailing list"
+        }
+      ]
+    },
+    {
+      "title": "4. Dwarkesh Patel 提议让前沿模型先接受公众使用检验",
+      "keywords": [
+        "模型治理",
+        "公开部署",
+        "观点争论"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Dwarkesh Podcast",
+          "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+          "published": "2026-12-02 19:23:03.811 UTC",
+          "author": "Dwarkesh Patel",
+          "section": "Blog"
+        }
+      ]
+    },
+    {
+      "title": "5. Motional 宣布在拉斯维加斯上线 Uber 无人驾驶商业服务",
+      "keywords": [
+        "自动驾驶",
+        "商业运营",
+        "Uber"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Motional",
+          "url": "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas",
+          "published": "2026-12-02（原文仅日期，未注明时区）"
+        }
+      ]
+    },
+    {
+      "title": "6. 瑞士资讯：欧安组织卢加诺会议聚焦下一任主席国安排",
+      "keywords": [
+        "欧安组织",
+        "卢加诺",
+        "多边外交"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "SWI swissinfo.ch",
+          "url": "https://www.swissinfo.ch/chi/%e5%a4%96%e4%ba%a4%e4%ba%8b%e5%8a%a1/%e5%9c%a8%e5%88%86%e8%a3%82%e4%b8%8e%e5%83%b5%e5%b1%80%e4%b8%ad%e6%b1%82%e5%85%b1%e8%af%86%ef%bc%9a%e6%ac%a7%e5%ae%89%e7%bb%84%e7%bb%87%e9%83%a8%e9%95%bf%e7%ba%a7%e4%bc%9a%e8%ae%ae%e5%b0%86%e5%9c%a8%e5%8d%a2%e5%8a%a0%e8%af%ba%e4%b8%be%e8%a1%8c/92466146",
+          "published": "2026-12-02 09:00 CET（UTC+01:00）",
+          "author": "Giannis Mavris",
+          "section": "外交事务"
+        }
+      ]
+    },
+    {
+      "title": "7. 美国众院外委会共和党公布黄仁勋访谈摘要",
+      "keywords": [
+        "芯片出口",
+        "国会监督",
+        "英伟达"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "美国众议院外交事务委员会共和党",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+          "published": "2026-12-01 21:35:40 EST（UTC−05:00；北京时间12月2日10:35）",
+          "section": "Press Release"
+        }
+      ]
+    },
+    {
+      "title": "8. 新华财经：澳大利亚三季度 GDP 同比增长1.9%",
+      "keywords": [
+        "澳大利亚",
+        "GDP",
+        "宏观数据"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华财经／中国金融信息网",
+          "url": "https://www.cnfin.com/hs-lb/detail/20261202/4503254_1.html",
+          "published": "2026-12-02（原文仅日期，未注明时区）",
+          "author": "李晓渝",
+          "section": "汇市"
+        }
+      ]
+    }
   ]
 }
