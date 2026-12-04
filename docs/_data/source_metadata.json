@@ -12880,5 +12880,146 @@
         }
       ]
     }
+  ],
+  "2026-12-04": [
+    {
+      "title": "1. Rex 开放下载，支持跨设备管理终端与代理会话",
+      "keywords": [
+        "Rex",
+        "终端会话",
+        "代理工作流"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Superlogical",
+          "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+          "published": "2026-12-03（原文仅日期，未注明时区）",
+          "author": "Alasdair Monk"
+        }
+      ]
+    },
+    {
+      "title": "2. Axel Labs 展示单卡运行大模型，依赖约468 GiB主机内存",
+      "keywords": [
+        "推理引擎",
+        "RTX 4090",
+        "内存卸载"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Axel Labs",
+          "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+          "published": "2026-12-03（原文仅日期，未注明时区）"
+        }
+      ]
+    },
+    {
+      "title": "3. Mistral 推出 Crashtral 预览，面向汽车正面碰撞预测",
+      "keywords": [
+        "Crashtral",
+        "物理模型",
+        "碰撞仿真"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+          "published": "2026-12-03（官方新闻目录日期，未注明时区）"
+        },
+        {
+          "role": "辅来源",
+          "site": "Mistral AI 新闻目录",
+          "url": "https://mistral.ai/news/",
+          "note": "仅用于核对该文2026-12-03日期，未注明时区"
+        }
+      ]
+    },
+    {
+      "title": "4. 科创板日报梳理 AI 出海路径：从调用计费到行业交付",
+      "keywords": [
+        "Token出海",
+        "API服务",
+        "行业应用"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "科创板日报／财联社",
+          "url": "https://api3.cls.cn/share/article/2551451?app=stib&os=android&sv=210",
+          "published": "2026-12-03（原文仅日期，未注明时区）",
+          "author": "李佳怡"
+        }
+      ]
+    },
+    {
+      "title": "5. 新华财经：纽约黄金期货收于每盎司3758.8美元",
+      "keywords": [
+        "黄金期货",
+        "美元报价",
+        "贵金属"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华财经／中国金融信息网",
+          "url": "https://www.cnfin.com/yw-lb/detail/20261204/4504387_1.html",
+          "published": "2026-12-04（原文仅日期，未注明时区）；行情所属日为12月3日",
+          "author": "徐静"
+        }
+      ]
+    },
+    {
+      "title": "6. 新华财经快讯：SPDR 黄金持仓增加2.850吨",
+      "keywords": [
+        "SPDR",
+        "黄金ETF",
+        "持仓变化"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华财经／中国金融信息网",
+          "url": "https://www.cnfin.com/kx/detail/20261204/4504375_1.html",
+          "published": "2026-12-04（原文仅日期，未注明时区）；持仓截至12月3日"
+        }
+      ]
+    },
+    {
+      "title": "7. 美国之音报道国际刑警大会闭幕及银色通告争议",
+      "keywords": [
+        "国际刑警",
+        "银色通告",
+        "执法合作"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "美国之音中文网",
+          "url": "https://www.voachinese.com/a/experts-raise-doubts-over-interpol-s-silver-notice-20261203/8230737.html",
+          "published": "2026-12-03 22:14（原文显示时间，未明确标注该时间的时区）",
+          "author": "高锋"
+        }
+      ]
+    },
+    {
+      "title": "8. 新华财经：欧元区10月 PPI 环比上涨1.7%",
+      "keywords": [
+        "欧元区",
+        "PPI",
+        "能源价格"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华财经／中国金融信息网",
+          "url": "https://www.cnfin.com/hs-lb/detail/20261203/4504207_1.html",
+          "published": "2026-12-03（原文仅日期，未注明时区）；数据所属月为10月",
+          "author": "黄晓兰"
+        }
+      ]
+    }
   ]
 }
