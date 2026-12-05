@@ -13021,5 +13021,119 @@
         }
       ]
     }
+  ],
+  "2026-12-05": [
+    {
+      "title": "1. 阿里开放百慕大科研系统，强调研究者主导求证过程",
+      "keywords": [
+        "科研协作",
+        "百慕大",
+        "证据追溯"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "BermudaScope",
+          "url": "https://bermudascope.ai/zh/",
+          "note": "官方产品说明页未标注发布时间"
+        },
+        {
+          "role": "辅来源",
+          "site": "新华网",
+          "url": "https://www.xinhuanet.com/tech/20261204/909d3ca211db4c76929e54f0d046b151/c.html",
+          "published": "2026-12-04 13:05:26（原页未明示时区）"
+        }
+      ]
+    },
+    {
+      "title": "2. Qwen4-35B-A3B 上线 Hugging Face，提供多模态开放权重",
+      "keywords": [
+        "Qwen4",
+        "多模态",
+        "开放权重"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Qwen／Hugging Face",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "note": "模型卡；页面提交时间不作为发布日期"
+        },
+        {
+          "role": "辅来源",
+          "site": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/qwen4",
+          "published": "2026-12-04（原文仅日期，未明示时区）"
+        }
+      ]
+    },
+    {
+      "title": "3. InfoQ观察模型交易：采购成本还包括服务质量与履约记录",
+      "keywords": [
+        "模型采购",
+        "服务验真",
+        "履约记录"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw",
+          "author": "褚杏娟",
+          "published": "2026-12-04（原文仅日期，未明示时区）"
+        }
+      ]
+    },
+    {
+      "title": "4. 金十解读黄金储备风险：账面价值与危机流动性需要分开",
+      "keywords": [
+        "黄金储备",
+        "流动性",
+        "风险配置"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "金十数据",
+          "url": "https://xnews.jin10.com/details/236824",
+          "section": "市场参考",
+          "published": "2026-12-04 09:48:54（页面数据字段，未明示时区）"
+        }
+      ]
+    },
+    {
+      "title": "5. 美联社报道萨罗夫事故后续，俄方称无辐射泄漏",
+      "keywords": [
+        "萨罗夫",
+        "事故通报",
+        "核安全"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "AP News",
+          "url": "https://apnews.com/article/russia-nuclear-deaths-d0cea32447d316c4ee474f552e3dbb7b",
+          "author": "Vladimir Isachenkov",
+          "section": "World News",
+          "published": "2026-12-04 09:01:30 UTC（原页结构化数据）"
+        }
+      ]
+    },
+    {
+      "title": "6. 新华财经：印度央行加息50个基点，回购利率升至6%",
+      "keywords": [
+        "印度央行",
+        "回购利率",
+        "通胀"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华财经／中国金融信息网",
+          "url": "https://www.cnfin.com/hg-lb/detail/20261204/4504543_1.html",
+          "published": "2026-12-04（原文仅日期，未明示时区）"
+        }
+      ]
+    }
   ]
 }
