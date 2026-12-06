@@ -13135,5 +13135,177 @@
         }
       ]
     }
+  ],
+  "2026-12-06": [
+    {
+      "title": "1. datasette-llm 0.2a0 增加统一命令入口，简化插件环境配置",
+      "keywords": [
+        "Datasette",
+        "命令行",
+        "插件配置"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Simon Willison’s Weblog",
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+          "author": "Simon Willison",
+          "published": "2026-12-05 23:12（正文未明示时区；原站RSS为23:12:52 UTC）"
+        }
+      ]
+    },
+    {
+      "title": "2. 近期榜单发现：Infisical 为 AI 代理集中管理访问凭据",
+      "keywords": [
+        "代理访问",
+        "凭据管理",
+        "开源工具"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub／Infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "author": "Infisical",
+          "note": "GitHub日榜采样：2026-12-06 01:00:30 UTC；不是项目发布日期"
+        }
+      ]
+    },
+    {
+      "title": "3. OpenAI 与 Anthropic 联合声明发现部分密码体系弱点",
+      "keywords": [
+        "密码学",
+        "后量子迁移",
+        "模型安全"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "OpenAI",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "author": "OpenAI",
+          "published": "2026-12-05（原文仅日期，未明示时区）"
+        }
+      ]
+    },
+    {
+      "title": "4. 字节研究负责人解释自研路线与不采用蒸馏的考量",
+      "keywords": [
+        "字节Seed",
+        "模型自研",
+        "训练数据"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "财联社／科创板日报",
+          "url": "https://www.cls.cn/detail/2553933",
+          "author": "王耐",
+          "published": "2026-12-05 22:33（原文未明示时区）"
+        }
+      ]
+    },
+    {
+      "title": "5. 新华社探访庆阳词元产业，关注算力服务与融资支持",
+      "keywords": [
+        "词元服务",
+        "算力运营",
+        "企业融资"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华网",
+          "url": "https://www3.xinhuanet.com/tech/20261205/fdb412a6f80443c0b1a6b57a48623e98/c.html",
+          "author": "梁军、张睿",
+          "published": "2026-12-05 21:44:33（原文未明示时区）"
+        }
+      ]
+    },
+    {
+      "title": "6. 新华财经：12月4日纽约黄金期货收于每盎司3820.1美元",
+      "keywords": [
+        "黄金期货",
+        "收盘价格",
+        "交易日期"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华财经／中国金融信息网",
+          "url": "https://www.cnfin.com/dz-lb/detail/20261205/4504931_1.html",
+          "author": "徐静",
+          "published": "2026-12-05 10:35:10（原页publishTime字段，未明示时区）；行情所属交易日为12月4日"
+        }
+      ]
+    },
+    {
+      "title": "7. 德国外长启程访问巴基斯坦和中国，议程涉及贸易与安全",
+      "keywords": [
+        "德国外交",
+        "贸易关系",
+        "地区安全"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "德国外交部",
+          "url": "https://www.auswaertiges-amt.de/de/aussenpolitik/asien/2814258-2814258",
+          "author": "德国外交部",
+          "published": "2026-12-05（原文仅日期，未明示时区）"
+        }
+      ]
+    },
+    {
+      "title": "8. 英国军情六处负责人呼吁就 AI 危机热线开展对话",
+      "keywords": [
+        "危机热线",
+        "人工智能治理",
+        "国际对话"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GOV.UK",
+          "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+          "author": "Blaise Metreweli",
+          "published": "2026-12-05 10:41:00 UTC（原页首次发布字段）；演讲日期为12月5日"
+        }
+      ]
+    },
+    {
+      "title": "9. 新华社：惠誉将匈牙利主权评级展望上调至稳定",
+      "keywords": [
+        "主权评级",
+        "匈牙利",
+        "信用展望"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华网",
+          "url": "https://www1.xinhuanet.com/world/20261205/c84042491b094a308421da9855d9a05c/c.html",
+          "author": "陈浩",
+          "published": "2026-12-05 21:24:13（原文未明示时区）；评级决定日期为12月4日"
+        }
+      ]
+    },
+    {
+      "title": "10. 新华财经：巴西众议院通过大型科技平台监管法案",
+      "keywords": [
+        "平台监管",
+        "数字竞争",
+        "巴西"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华财经／中国金融信息网",
+          "url": "https://www.cnfin.com/hs-lb/detail/20261205/4504948_1.html",
+          "author": "杨家和",
+          "published": "2026-12-05 12:20:24（原页publishTime字段，未明示时区；表决时间写作“近日”）"
+        }
+      ]
+    }
   ]
 }
