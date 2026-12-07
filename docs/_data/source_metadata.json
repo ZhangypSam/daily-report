@@ -13307,5 +13307,179 @@
         }
       ]
     }
+  ],
+  "2026-12-07": [
+    {
+      "title": "1. 近期榜单发现：Strata 为消费级电脑提供本地模型运行入口",
+      "keywords": [
+        "本地模型",
+        "消费级硬件",
+        "Strata"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub／Niko1221/Strata",
+          "url": "https://github.com/Niko1221/Strata",
+          "note": "GitHub日榜采样2026-12-07 01:03:59 UTC（不是发布日期）"
+        }
+      ]
+    },
+    {
+      "title": "2. 近期榜单发现：OpenWorker 将桌面代理与应用开发 SDK 分开提供",
+      "keywords": [
+        "桌面代理",
+        "权限审批",
+        "开发工具"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub／andrewyng/openworker",
+          "url": "https://github.com/andrewyng/openworker",
+          "note": "GitHub日榜采样2026-12-07 01:03:59 UTC（不是发布日期）"
+        }
+      ]
+    },
+    {
+      "title": "3. 近期榜单发现：oMLX 用分层缓存管理 Mac 本地推理",
+      "keywords": [
+        "苹果芯片",
+        "本地推理",
+        "KV缓存"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub／jundot/omlx",
+          "url": "https://github.com/jundot/omlx",
+          "note": "GitHub日榜采样2026-12-07 01:03:59 UTC（不是发布日期）"
+        }
+      ]
+    },
+    {
+      "title": "4. 闫俊杰谈 MiniMax 的稀疏注意力与算力设计",
+      "keywords": [
+        "MiniMax",
+        "稀疏注意力",
+        "算力"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "科创板日报",
+          "url": "https://www.chinastarmarket.cn/detail/2554088",
+          "published": "2026-12-06 17:41:30（原文未明示时区）",
+          "author": "黄心怡",
+          "section": "科创板电报",
+          "category": "人工智能、算力、HBM、港股动态"
+        }
+      ]
+    },
+    {
+      "title": "5. 元缘介绍面向企业的 AI 招聘订阅模式，仍处早期验证阶段",
+      "keywords": [
+        "AI招聘",
+        "年度订阅",
+        "融资计划"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "36氪欧洲站／用户原创",
+          "url": "https://eu.36kr.com/zh/p/4095868280455938",
+          "author": "新用户741188253",
+          "posted": "2026-12-06 15:15（页面未明示时区）",
+          "note": "用户原创项目介绍；非经审计经营数据"
+        }
+      ]
+    },
+    {
+      "title": "6. 经济日报分析黄金波动，提醒区分长期配置与短期行情",
+      "keywords": [
+        "黄金波动",
+        "实际利率",
+        "配置风险"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "经济日报",
+          "url": "https://www.jingjiribao.cn/static/detail.jsp?id=703803",
+          "published": "2026-12-07 06:46:01（原文未明示时区）",
+          "author": "马春阳"
+        }
+      ]
+    },
+    {
+      "title": "7. 新华社：冈比亚选委会宣布巴罗赢得连任",
+      "keywords": [
+        "冈比亚",
+        "总统选举",
+        "巴罗"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华社／新华网",
+          "url": "https://www.xinhuanet.com/20261207/a32c108bd9404ee395450836f6efe78b/c.html",
+          "published": "2026-12-07 01:09:51（原文未明示时区）",
+          "author": "陈晨、齐琪"
+        }
+      ]
+    },
+    {
+      "title": "8. 托卡耶夫在约旦会见古特雷斯，讨论联合国合作",
+      "keywords": [
+        "哈萨克斯坦",
+        "联合国",
+        "人道主义"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "哈萨克国际通讯社",
+          "url": "https://cn.inform.kz/news/huiguochang-ef39bfba/",
+          "published": "2026-12-06 23:15 UTC+05:00（原站发布时间字段）",
+          "author": "木合塔尔 木拉提",
+          "author_label": "编译",
+          "category": "总统、外交、哈斯穆-卓玛尔特·托卡耶夫、联合国、政治"
+        }
+      ]
+    },
+    {
+      "title": "9. 新华财经：巴西公布航空业信贷与费用支持方案",
+      "keywords": [
+        "巴西",
+        "航空信贷",
+        "运营成本"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华财经／中国金融信息网",
+          "url": "https://www.cnfin.com/hg-lb/detail/20261206/4505122_1.html",
+          "published": "2026-12-06 09:51:31（原页publishTime，未明示时区）",
+          "author": "杨家和"
+        }
+      ]
+    },
+    {
+      "title": "10. 新华财经调查海底数据中心：能效优势仍需接受成本检验",
+      "keywords": [
+        "海底数据中心",
+        "绿色算力",
+        "运维成本"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华财经／中国金融信息网",
+          "url": "https://m.cnfin.com/yw-lb/zixun/20261206/4505135_1.html",
+          "published": "2026-12-06 10:38（原文未明示时区）",
+          "author": "李文哲、陈碧琪、高少华"
+        }
+      ]
+    }
   ]
 }
