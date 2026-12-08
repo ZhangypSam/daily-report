@@ -13481,5 +13481,181 @@
         }
       ]
     }
+  ],
+  "2026-12-08": [
+    {
+      "title": "1. GitHub 正式开放 Copilot Fusion，按任务轮次选择模型与工作方式",
+      "keywords": [
+        "编程代理",
+        "模型路由",
+        "按量计费"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub Blog",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "published": "2026-12-07 16:54:29 UTC"
+        }
+      ]
+    },
+    {
+      "title": "2. 近期榜单发现：ICM Architect 用目录和文档组织代理工作",
+      "keywords": [
+        "代理技能",
+        "目录结构",
+        "状态管理"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub／RinDig",
+          "url": "https://github.com/RinDig/icm-architect",
+          "note": "日榜采样2026-12-08 01:05:54 UTC；不是发布日期"
+        },
+        {
+          "role": "辅来源",
+          "site": "GitHub Trending",
+          "url": "https://github.com/trending?since=daily",
+          "note": "日榜采样2026-12-08 01:05:54 UTC；不是发布日期"
+        }
+      ]
+    },
+    {
+      "title": "3. Simon Willison 分享 AI 界面审查清单，关注装饰与文案噪声",
+      "keywords": [
+        "界面设计",
+        "审查清单",
+        "提示词"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Simon Willison’s Weblog",
+          "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+          "published": "2026-12-07 05:33:18 UTC（原站RSS；页面未标时区）",
+          "author": "Simon Willison",
+          "section": "Link Blog"
+        },
+        {
+          "role": "辅来源",
+          "site": "GitHub Gist",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "author": "birep",
+          "note": "审查清单正文；未以最近活动时间代表首发时间"
+        }
+      ]
+    },
+    {
+      "title": "4. Cohere 发布 Transcribe 2 与 Nano 开放权重语音识别模型",
+      "keywords": [
+        "语音识别",
+        "开放权重",
+        "时间戳"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Cohere",
+          "url": "https://cohere.com/blog/transcribe-2",
+          "published": "2026-12-07 14:00:59.654 UTC（结构化发布时间）",
+          "author": "Cohere Team",
+          "section": "Blog"
+        },
+        {
+          "role": "辅来源",
+          "site": "Simon Willison’s Weblog",
+          "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+          "author": "Simon Willison",
+          "published": "2026-12-07 21:46（页面未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "5. 证券时报分析 Token 出海：调用量增长仍需接受利润检验",
+      "keywords": [
+        "词元出海",
+        "推理服务",
+        "商业模式"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "证券时报",
+          "url": "https://www.stcn.com/article/detail/4370613.html",
+          "published": "2026-12-08 07:02（原文未明示时区）",
+          "author": "尹靖霏",
+          "section": "产经",
+          "note": "证券时报2026-12-08 A003版；行业评论"
+        }
+      ]
+    },
+    {
+      "title": "6. 中新社：11 月末中国黄金储备增至 7894 万盎司",
+      "keywords": [
+        "黄金储备",
+        "央行购金",
+        "储备结构"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "中国新闻网／中新社",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744517.shtml",
+          "published": "2026-12-07 21:16:01（原文未明示时区）",
+          "author": "陶思阅",
+          "section": "财经"
+        }
+      ]
+    },
+    {
+      "title": "7. 133 国发布人道宣言，重申战争规则与人类管控军事 AI",
+      "keywords": [
+        "国际人道法",
+        "约旦会议",
+        "军事人工智能"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "红十字国际委员会",
+          "url": "https://www.icrc.org/zh/statement/declaration-preserving-humanity-war",
+          "published": "2026-12-07（页面日期；结构化发布为16:52:59 UTC+01:00）",
+          "section": "发言"
+        }
+      ]
+    },
+    {
+      "title": "8. 政治局会议部署 2027 年经济工作，强调内需、就业与稳市场",
+      "keywords": [
+        "宏观政策",
+        "扩大内需",
+        "就业优先"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华网／新华社",
+          "url": "https://www1.xinhuanet.com/politics/leaders/20261207/23bb94c77d7d4d9ab041722328efad32/c.html",
+          "published": "2026-12-07 14:07:33（原文未明示时区）"
+        }
+      ]
+    },
+    {
+      "title": "9. 纳斯达克宣布启动每周五天、每天 23 小时交易",
+      "keywords": [
+        "纳斯达克",
+        "交易时段",
+        "市场基础设施"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Nasdaq Newsroom",
+          "url": "https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading?hl=zh-CN",
+          "published": "2026-12-06 21:00 EST（UTC−05:00）"
+        }
+      ]
+    }
   ]
 }
