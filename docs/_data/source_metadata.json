@@ -13657,5 +13657,200 @@
         }
       ]
     }
+  ],
+  "2026-12-09": [
+    {
+      "title": "1. Earshot 把语音转写搬进浏览器，作者称音频留在设备端",
+      "keywords": [
+        "语音转写",
+        "浏览器",
+        "本地推理"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Robert Wittams",
+          "url": "https://robert.wittams.com/posts/earshot/",
+          "published": "2026-12-08（原文仅日期，未明示时区）",
+          "author": "Robert Wittams"
+        },
+        {
+          "role": "辅来源",
+          "site": "Simon Willison’s Weblog",
+          "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+          "published": "2026-12-08 22:38:00 UTC（原站 RSS）",
+          "author": "Simon Willison"
+        }
+      ]
+    },
+    {
+      "title": "2. Cloudflare CLI 1.0 正式发布，为开发者和编码代理提供统一命令入口",
+      "keywords": [
+        "命令行",
+        "编码代理",
+        "Cloudflare"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Cloudflare Developers",
+          "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+          "published": "2026-12-08（原文仅日期，未明示时区）",
+          "section": "Changelog"
+        }
+      ]
+    },
+    {
+      "title": "3. 近期榜单发现：OpenUI 用受控组件把模型输出渲染成界面",
+      "keywords": [
+        "生成式界面",
+        "流式渲染",
+        "组件约束"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub／thesysdev",
+          "url": "https://github.com/thesysdev/openui",
+          "note": "GitHub Trending 日榜采样 2026-12-09 01:07:08 UTC；不是项目发布日期。"
+        }
+      ]
+    },
+    {
+      "title": "4. Google 发布 Nano Banana 3，增加对象分离、图层与透明背景控制",
+      "keywords": [
+        "图像编辑",
+        "图层",
+        "Nano Banana 3"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Google The Keyword",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "published": "2026-12-08 17:00:00 UTC",
+          "author": "Bea Alessio、Nicole Segaran"
+        }
+      ]
+    },
+    {
+      "title": "5. Anthropic 更新密码分析使用政策，同时承认可能误拦正常研究",
+      "keywords": [
+        "使用政策",
+        "密码分析",
+        "误拦截"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Claude／Anthropic",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+          "published": "2026-12-08（原文仅日期，未明示时区）",
+          "section": "Changelog"
+        }
+      ]
+    },
+    {
+      "title": "6. Niantic Spatial 发布 Vega，面向真实场景三维重建与定位",
+      "keywords": [
+        "物理AI",
+        "三维重建",
+        "视觉定位"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Niantic Spatial",
+          "url": "https://www.nianticspatial.com/blog/vega",
+          "published": "2026-12-08（原文仅日期，未明示时区）",
+          "author": "Niantic Spatial"
+        }
+      ]
+    },
+    {
+      "title": "7. 科创板日报：阿里发布 HappyWan，主打一次生成 45 秒影音",
+      "keywords": [
+        "HappyWan",
+        "视频生成",
+        "生成成本"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "财联社／科创板日报",
+          "url": "https://api3.cls.cn/share/article/2556546?app=&os=web&sv=859",
+          "published": "2026-12-08 20:14（原文未明示时区）",
+          "author": "黄心怡",
+          "section": "人工智能"
+        }
+      ]
+    },
+    {
+      "title": "8. 金山办公称 AI 带动付费转化，个人端探索订阅加用量模式",
+      "keywords": [
+        "WPS",
+        "付费转化",
+        "用量计费"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "证券时报／人民财讯",
+          "url": "https://www.stcn.com/article/detail/4371638.html",
+          "published": "2026-12-08 16:03（原文未明示时区）",
+          "author": "欧阳佟"
+        }
+      ]
+    },
+    {
+      "title": "9. 世界黄金协会：11 月实物黄金 ETF 净流出 16 亿美元",
+      "keywords": [
+        "黄金ETF",
+        "资金流向",
+        "持仓"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "世界黄金协会",
+          "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
+          "published": "2026-12-08 12:00:00 UTC（结构化发布时间）",
+          "section": "Gold ETF Flows"
+        }
+      ]
+    },
+    {
+      "title": "10. GameStop 三季度营业利润上升，净利润受税项等因素影响下降",
+      "keywords": [
+        "GameStop",
+        "季度财报",
+        "利润口径"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GameStop 投资者关系",
+          "url": "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx",
+          "published": "2026-12-08（原文仅日期，未明示时区）"
+        }
+      ]
+    },
+    {
+      "title": "11. Cloudflare 宣布 2027 年提高 R2 标准存储价格，出口流量仍免费",
+      "keywords": [
+        "云存储",
+        "R2",
+        "服务定价"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Cloudflare Developers",
+          "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+          "published": "2026-12-08（原文仅日期，未明示时区）",
+          "section": "Changelog"
+        }
+      ]
+    }
   ]
 }
