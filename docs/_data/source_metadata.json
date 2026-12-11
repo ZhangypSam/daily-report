@@ -14086,5 +14086,282 @@
         }
       ]
     }
+  ],
+  "2026-12-11": [
+    {
+      "title": "1. Google 发布 Gemini Transcribe 1，支持最长八小时音频转录",
+      "keywords": [
+        "语音转录",
+        "Gemini",
+        "长音频"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "author": "Parisa Haghani、Anton Beckerman",
+          "published": "2026-12-10 17:00 UTC"
+        }
+      ]
+    },
+    {
+      "title": "2. Grafana 发布可自托管的可观测性模型与代理评判模型",
+      "keywords": [
+        "可观测性",
+        "开放权重",
+        "代理评估"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Grafana Labs",
+          "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+          "published": "2026-12-10（原文仅日期，未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "3. 近期榜单发现：LangBot 把知识库和工作流接入聊天应用",
+      "keywords": [
+        "聊天机器人",
+        "知识库",
+        "工作流"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub · LangBot",
+          "url": "https://github.com/langbot-app/LangBot/blob/master/README.md",
+          "author": "langbot-app",
+          "note": "榜单采样：2026-12-11 09:06:04 北京时间；不是项目发布日期"
+        },
+        {
+          "role": "辅来源",
+          "site": "GitHub Trending 日榜",
+          "url": "https://github.com/trending?since=daily",
+          "note": "采样于2026-12-11 01:06:04.898109 UTC，窗口边界由平台定义；非项目发布。"
+        }
+      ]
+    },
+    {
+      "title": "4. 近期榜单发现：Context Mode 用本地索引减少代理上下文负担",
+      "keywords": [
+        "上下文管理",
+        "本地索引",
+        "编码代理"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub · Context Mode",
+          "url": "https://github.com/mksglu/context-mode/blob/main/README.md",
+          "author": "mksglu",
+          "note": "榜单采样：2026-12-11 09:06:04 北京时间；不是项目发布日期"
+        },
+        {
+          "role": "辅来源",
+          "site": "GitHub Trending 日榜",
+          "url": "https://github.com/trending?since=daily",
+          "note": "采样于2026-12-11 01:06:04.898109 UTC，窗口边界由平台定义；非项目发布。"
+        }
+      ]
+    },
+    {
+      "title": "5. Zyphra 发布 ZAYA1.5 扩散语言模型，公布代理任务与解码测试",
+      "keywords": [
+        "扩散模型",
+        "推测解码",
+        "代理任务"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Zyphra",
+          "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+          "published": "2026-12-10（原文仅日期，未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "6. DeepMind 推出 AlphaFold Kinome，开放六个物种的激酶预测",
+      "keywords": [
+        "AlphaFold",
+        "激酶",
+        "科研预测"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Google DeepMind",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+          "author": "AlphaFold Kinome team",
+          "published": "2026-12-10 14:00 UTC"
+        }
+      ]
+    },
+    {
+      "title": "7. 财联社报道 DeepSeek IPO 目标估值传闻，商业化仍是考验",
+      "keywords": [
+        "DeepSeek",
+        "上市传闻",
+        "商业化"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "财联社 · 科创板日报",
+          "url": "https://www.cls.cn/detail/2559116",
+          "author": "田野、黄心怡",
+          "section": "科创板最新动态",
+          "published": "2026-12-11 00:29（页面显示，未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "8. 时代财经采访 AI 短片创作者：爆款播放量仍难保证持续收入",
+      "keywords": [
+        "AI短片",
+        "制作成本",
+        "持续收入"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "36氪 · 时代财经授权稿",
+          "url": "https://eu.36kr.com/zh/p/4106144368264962",
+          "author": "庞宇",
+          "published": "2026-12-10 16:58（页面显示，未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "9. 世界黄金协会 2027 年展望：关注利率、美元与购金需求",
+      "keywords": [
+        "黄金展望",
+        "利率美元",
+        "央行购金"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34669752",
+          "author": "孙铭蔚",
+          "section": "牛市点线面",
+          "published": "2026-12-10 11:28:05 UTC（页面显示19:28）"
+        }
+      ]
+    },
+    {
+      "title": "10. 金十数据：印度十一月黄金 ETF 净流入升至十个月高位",
+      "keywords": [
+        "印度",
+        "黄金ETF",
+        "资金流入"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "金十数据",
+          "url": "https://xnews.jin10.com/details/237336",
+          "author": "杨大盘",
+          "section": "市场参考",
+          "published": "2026-12-10（原文称周四；同文转载日期核对，精确原发时刻未展示）"
+        },
+        {
+          "role": "辅来源",
+          "site": "新浪财经 · 金十数据转载",
+          "url": "https://finance.sina.cn/2026-12-10/detail-inkcrwsk6411675.d.html?cid=76576&node_id=76576&vt=4&wm=3166_0001",
+          "published": "12月10日17:07（转载页面未标时区）",
+          "note": "原发时刻未展示，转载日期仅用于同文日期交叉核对。"
+        }
+      ]
+    },
+    {
+      "title": "11. BBC：艾森科特赢得信任投票，接替内塔尼亚胡出任以色列总理",
+      "keywords": [
+        "以色列",
+        "信任投票",
+        "少数政府"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "BBC News",
+          "url": "https://www.bbc.com/news/articles/cvj6lg1nk2p2o",
+          "author": "Hafsa Khalil",
+          "published": "2026-12-10 21:51 UTC；更新于12-11 00:11 UTC"
+        }
+      ]
+    },
+    {
+      "title": "12. 外交部：王毅会见慕安会主席伊辛格，讨论对话与安全合作",
+      "keywords": [
+        "中欧对话",
+        "慕安会",
+        "多边合作"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "中国外交部",
+          "url": "https://www.fmprc.gov.cn/web/wjdt_674879/gjldrhd_674881/202612/t20261210_12077152.shtml",
+          "section": "外交动态 · 领导人活动",
+          "published": "2026-12-10 22:50（页面显示，未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "13. 欧盟就军事跨境运输规则达成临时协议，仍待正式通过",
+      "keywords": [
+        "欧盟",
+        "军事运输",
+        "临时协议"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "欧盟理事会",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/military-mobility-council-and-parliament-strike-a-deal-on-fast-tracking-the-movement-of-troops-and-equipment-across-europe/",
+          "section": "Press release",
+          "published": "2026-12-10 04:20（页面未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "14. 中央经济工作会议部署 2027 年政策，强调内需与就业",
+      "keywords": [
+        "经济工作会议",
+        "扩大内需",
+        "就业优先"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华社 · 中央社会工作部刊载",
+          "url": "https://www.zyshgzb.gov.cn/n1/2026/1210/c459392-40849191.html",
+          "published": "2026-12-10 18:08（页面显示，未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "15. 新华财经：巴西央行将基准利率维持在 13.75%",
+      "keywords": [
+        "巴西央行",
+        "基准利率",
+        "通胀"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华财经 · 中国金融信息网",
+          "url": "https://www.cnfin.com/hs-lb/detail/20261210/4507131_1.html",
+          "author": "杨家和",
+          "section": "汇市",
+          "published": "2026-12-10 10:40:14（页面元数据未标时区）；决议为当地12月9日"
+        }
+      ]
+    }
   ]
 }
