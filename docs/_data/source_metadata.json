@@ -14363,5 +14363,221 @@
         }
       ]
     }
+  ],
+  "2026-12-12": [
+    {
+      "title": "1. Datasette GraphQL 插件接入代理，协助编写和测试查询",
+      "keywords": [
+        "GraphQL",
+        "数据查询",
+        "代理集成"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Simon Willison’s Weblog",
+          "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+          "author": "Simon Willison",
+          "section": "Link Blog",
+          "published": "2026-12-11 23:52:35 UTC（作者 RSS）"
+        },
+        {
+          "role": "辅来源",
+          "site": "Simon Willison’s Weblog",
+          "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+          "author": "Simon Willison",
+          "published": "2026-12-11 21:16:05 UTC（作者 RSS）"
+        }
+      ]
+    },
+    {
+      "title": "2. 近期榜单发现：MiniMax Code 提供终端、SDK 与编辑器代理接口",
+      "keywords": [
+        "编程代理",
+        "SDK",
+        "工作流"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub",
+          "url": "https://github.com/MiniMax-AI/minimax-code",
+          "author": "MiniMax-AI",
+          "note": "近期日榜发现；仓库文档未据此认定为当天发布"
+        }
+      ]
+    },
+    {
+      "title": "3. 近期榜单发现：Salesforce 开放面向开发代理的技能与插件库",
+      "keywords": [
+        "Salesforce",
+        "开发技能",
+        "插件"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub",
+          "url": "https://github.com/forcedotcom/sf-skills",
+          "author": "forcedotcom",
+          "note": "近期日榜发现；仓库文档未据此认定为当天发布"
+        }
+      ]
+    },
+    {
+      "title": "4. OpenAI 发布 GPT-6.3 Astra，加入原生音视频理解与持续工作模式",
+      "keywords": [
+        "多模态",
+        "持续模式",
+        "模型发布"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "author": "OpenAI",
+          "note": "公告正文未显示具体发布日期；由当日作者报道及独立评测交叉确认"
+        },
+        {
+          "role": "辅来源",
+          "site": "Simon Willison’s Weblog",
+          "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+          "author": "Simon Willison",
+          "published": "2026-12-11 22:30:41 UTC（作者 RSS）"
+        },
+        {
+          "role": "辅来源",
+          "site": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "published": "2026-12-11（页面未标具体时刻与时区）"
+        }
+      ]
+    },
+    {
+      "title": "5. 证券时报报道 OpenAI 在上海设立全资公司，业务涉及供应链管理",
+      "keywords": [
+        "OpenAI",
+        "上海",
+        "供应链"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "证券时报",
+          "url": "https://www.stcn.com/article/detail/4376828.html",
+          "section": "快讯",
+          "author": "人民财讯",
+          "published": "2026-12-11 14:45（原文未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "6. 闲鱼公布 AI 商品与服务治理范围，涉及中转服务和违规工具",
+      "keywords": [
+        "闲鱼",
+        "AI服务",
+        "平台治理"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "界面新闻",
+          "url": "https://www.jiemian.com/article/15439315.html",
+          "section": "快讯",
+          "author": "界面快报",
+          "published": "12月11日（原文正文日期，未标具体时刻与时区）"
+        }
+      ]
+    },
+    {
+      "title": "7. 亿邦动力分析：AI 商品内容服务的收费价值转向核验与完整交付",
+      "keywords": [
+        "电商内容",
+        "人工核验",
+        "服务定价"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "亿邦动力",
+          "url": "https://m.ebrun.com/728314.html",
+          "author": "亿邦AI",
+          "section": "AI",
+          "published": "2026-12-11 10:08（原文未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "8. 财联社：得州动用财政储备购买近五亿美元实物黄金",
+      "keywords": [
+        "实物黄金",
+        "财政储备",
+        "资产配置"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "财联社",
+          "url": "https://api3.cls.cn/share/article/2560025?app=&os=ios&sv=883",
+          "author": "李莹",
+          "section": "环球市场情报",
+          "published": "2026-12-11 19:10（原文未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "9. 托卡耶夫在里海管道联盟周年活动强调跨国能源合作",
+      "keywords": [
+        "哈萨克斯坦",
+        "能源运输",
+        "国际合作"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "哈萨克国际通讯社",
+          "url": "https://cn.inform.kz/news/lidaoshiguonengzuode-c5a07222/",
+          "author": "木合塔尔 木拉提",
+          "author_label": "编译",
+          "published": "2026-12-11 14:42 +05:00"
+        }
+      ]
+    },
+    {
+      "title": "10. 内地与澳门跨境支付通将于12月14日上线",
+      "keywords": [
+        "跨境支付",
+        "人民币",
+        "澳门元"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "澳门特别行政区政府",
+          "url": "https://www.gov.mo/zh-hans/news/957139/",
+          "author": "澳门金融管理局",
+          "published": "2026-12-11 17:10（原文未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "11. 新华财经：澳大利亚上调本财年通胀预期，下调增长预期",
+      "keywords": [
+        "澳大利亚",
+        "通胀预期",
+        "经济增长"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华财经",
+          "url": "https://www.cnfin.com/hs-lb/detail/20261211/4507631_1.html",
+          "author": "李晓渝",
+          "section": "汇市",
+          "published": "2026-12-11 09:23:01（页面元数据，未标时区）"
+        }
+      ]
+    }
   ]
 }
