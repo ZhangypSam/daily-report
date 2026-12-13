@@ -14579,5 +14579,173 @@
         }
       ]
     }
+  ],
+  "2026-12-13": [
+    {
+      "title": "1. 近期榜单发现：Weave Router 为代理请求选择模型",
+      "keywords": [
+        "模型路由",
+        "代理接口",
+        "自托管"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub · Weave Router",
+          "url": "https://github.com/weave-os/router/blob/main/README.md",
+          "note": "项目原仓库说明；本期日榜发现，不是新版本公告"
+        },
+        {
+          "role": "辅来源",
+          "site": "GitHub Trending 日榜",
+          "url": "https://github.com/trending?since=daily",
+          "note": "2026-12-13 09:00:28.794911 +08:00 采样"
+        }
+      ]
+    },
+    {
+      "title": "2. 近期榜单发现：ARTEX 将代理安全测试结果与证据关联",
+      "keywords": [
+        "安全测试",
+        "证据记录",
+        "多代理"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub · ARTEX",
+          "url": "https://github.com/BaaRai/ARTEX/blob/main/README.md",
+          "note": "项目原仓库说明；本期日榜发现，不是新版本公告"
+        },
+        {
+          "role": "辅来源",
+          "site": "GitHub Trending 日榜",
+          "url": "https://github.com/trending?since=daily",
+          "note": "2026-12-13 09:00:28.794911 +08:00 采样"
+        }
+      ]
+    },
+    {
+      "title": "3. 独立核验页报告 OpenAI 扩展黎曼假设形式化证明通过多项检查",
+      "keywords": [
+        "形式化证明",
+        "Lean",
+        "独立核验"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "MIT 数学系托管核验页面",
+          "url": "https://math.mit.edu/~drew/erh/",
+          "note": "页面记录具体提交、检查工具及结果；不代表本期复跑或学界最终认可",
+          "published": "核验页面生成：2026-12-12 21:00 UTC"
+        }
+      ]
+    },
+    {
+      "title": "4. 科创板日报：华为昇腾完成 Kimi K3.1Pro 超节点训推适配",
+      "keywords": [
+        "Kimi",
+        "昇腾",
+        "训推适配"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "科创板日报",
+          "url": "https://www.chinastarmarket.cn/detail/2560416",
+          "author": "黄心怡",
+          "section": "科创板电报",
+          "published": "2026-12-12 10:54:00（原文未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "5. 温州上线“企鹅微单”，连接企业订单与 AI 创业者",
+      "keywords": [
+        "订单撮合",
+        "一人公司",
+        "AI服务"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "温州新闻网 · 温度新闻",
+          "url": "https://www.66wz.com/wendu/system/2026/12/12/105888526.shtml",
+          "author": "张琳",
+          "section": "都市",
+          "published": "2026-12-12 20:12:44（原文未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "6. 定焦One访谈：AI 视频接单成本包含反复生成与订阅支出",
+      "keywords": [
+        "视频接单",
+        "制作成本",
+        "订阅支出"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "投资界 · 定焦One署名转载",
+          "url": "https://news.pedaily.cn/202612/573148.shtml",
+          "author": "金玙璠、王汉星、雷晶、王璐、陈丹",
+          "updated": "2026-12-12 13:41（页面更新标记，未标时区）",
+          "note": "五位受访者的自述；不是经审计财务数据。36氪候选原入口出现安全检测，未通过或绕过。"
+        }
+      ]
+    },
+    {
+      "title": "7. 联合早报周评：现货黄金一周收跌近2%，关注央行决议",
+      "keywords": [
+        "现货黄金",
+        "周度表现",
+        "央行决议"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "联合早报",
+          "url": "https://www.zaobao.com.sg/finance/world/story20261212-10145758",
+          "section": "全球财经",
+          "published": "2026-12-12 21:59（页面未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "8. 新华社：美国参议院通过短期政府支出法案",
+      "keywords": [
+        "美国参议院",
+        "临时拨款",
+        "政府支出"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华网 · 新华社",
+          "url": "https://www1.xinhuanet.com/20261212/726e9d55ed9b44088a1c98cbd68b6391/c.html",
+          "author": "刘亚南",
+          "published": "2026-12-12 12:37:51（原文未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "9. 新华财经：纽约股市12月11日涨跌不一，科技板块反弹",
+      "keywords": [
+        "美股",
+        "科技板块",
+        "收盘数据"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华财经 · 中国金融信息网",
+          "url": "https://m.cnfin.com/yw-lb/zixun/20261212/4508175_1.html",
+          "author": "刘亚南",
+          "published": "2026-12-12 09:50（原文未标时区）"
+        }
+      ]
+    }
   ]
 }
