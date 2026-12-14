@@ -14747,5 +14747,170 @@
         }
       ]
     }
+  ],
+  "2026-12-14": [
+    {
+      "title": "1. Simon Willison 用 shot-scraper 演示代理录制网页操作",
+      "keywords": [
+        "网页录屏",
+        "代理工作流",
+        "YAML"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Simon Willison’s Weblog",
+          "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+          "published": "2026-12-13 23:45:15 UTC（作者 Atom 源）；页面显示12月13日23:45，未标时区",
+          "author": "Simon Willison"
+        }
+      ]
+    },
+    {
+      "title": "2. 近期榜单发现：llmfit 根据本机硬件筛选可运行模型",
+      "keywords": [
+        "本地模型",
+        "硬件适配",
+        "量化"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub · AlexsJones/llmfit",
+          "url": "https://github.com/AlexsJones/llmfit",
+          "note": "近期榜单采样，非项目发布日期"
+        },
+        {
+          "role": "辅来源",
+          "site": "GitHub Trending",
+          "url": "https://github.com/trending?since=daily",
+          "note": "本期已归档日榜采样；不是六类新闻热度排名"
+        }
+      ]
+    },
+    {
+      "title": "3. Simon Willison 公布 Astra 动画与三维实验，也展示建模缺陷",
+      "keywords": [
+        "Astra",
+        "代码动画",
+        "三维建模"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Simon Willison’s Weblog",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "published": "2026-12-13 22:16:51 UTC（作者 Atom 源）；页面显示12月13日22:16，未标时区",
+          "author": "Simon Willison"
+        }
+      ]
+    },
+    {
+      "title": "4. 中国经营报访谈：AI 一人公司面临企业采购与持续交付门槛",
+      "keywords": [
+        "企业客户",
+        "采购周期",
+        "持续交付"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "东方财富 · 中国经营报署名转载",
+          "url": "https://finance.eastmoney.com/a/202612133954369015.html",
+          "published": "2026-12-13 21:46（页面未标时区）",
+          "author": "方超"
+        }
+      ]
+    },
+    {
+      "title": "5. 中新社走访上海乡村 OPC 社区：以任务组合组织 AI 交付",
+      "keywords": [
+        "一人公司",
+        "场景交付",
+        "上海张江"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "中国新闻网 · 中新社",
+          "url": "https://www.chinanews.com/cj/2026/12-13/10747786.shtml",
+          "published": "2026-12-13 14:15:27（页面未标时区）",
+          "author": "李姝徵"
+        }
+      ]
+    },
+    {
+      "title": "6. 每经周评：黄金白银经历单日重挫后小幅反弹",
+      "keywords": [
+        "黄金",
+        "白银",
+        "周度复盘"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "每日经济新闻",
+          "url": "https://m.nbd.com.cn/articles/2026-12-13/4677205.html",
+          "published": "2026-12-13 18:22（页面未标时区）",
+          "author": "吴永久、柯力"
+        }
+      ]
+    },
+    {
+      "title": "7. 哈萨克斯坦签署《阿尔忒弥斯协定》，强调继续多边航天合作",
+      "keywords": [
+        "哈萨克斯坦",
+        "航天合作",
+        "阿尔忒弥斯"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "NASA",
+          "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+          "published": "2026-12-13（公告仅列日期）",
+          "author": "Elizabeth Shaw"
+        },
+        {
+          "role": "辅来源",
+          "site": "哈萨克斯坦人工智能与数字发展部",
+          "url": "https://www.gov.kz/org/maidd/press/news/details/1348358?lang=en",
+          "published": "2026-12-13 21:17（页面未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "8. 新华社：加拿大与印度宣布完成全面经济伙伴关系协定谈判",
+      "keywords": [
+        "加拿大",
+        "印度",
+        "贸易谈判"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华网 · 新华社",
+          "url": "https://www.xinhuanet.com/20261213/cae6ec895786407885aeb6af171d695f/c.html",
+          "published": "2026-12-13 11:41:28（页面未标时区）",
+          "author": "林威"
+        }
+      ]
+    },
+    {
+      "title": "9. 微软通报 Azure 多区域存储故障，恢复工作仍在进行",
+      "keywords": [
+        "Azure",
+        "存储故障",
+        "服务恢复"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Microsoft Azure Status",
+          "url": "https://azure.status.microsoft/en-us/status",
+          "updated": "2026-12-14 00:50 UTC 更新"
+        }
+      ]
+    }
   ]
 }
