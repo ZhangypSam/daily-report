@@ -14912,5 +14912,228 @@
         }
       ]
     }
+  ],
+  "2026-12-15": [
+    {
+      "title": "1. OpenAI 推出 Skydive，让 ChatGPT 实时操作 Mac",
+      "keywords": [
+        "电脑操作",
+        "Skydive",
+        "实时交互"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive/",
+          "published": "2026-12-14（仅日期）",
+          "author": "OpenAI"
+        }
+      ]
+    },
+    {
+      "title": "2. Google 将连续对话、主动提醒与后台任务整合进 Gemini agent",
+      "keywords": [
+        "Gemini",
+        "连续对话",
+        "后台任务"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Google · The Keyword",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "published": "2026-12-14 17:00:00 UTC",
+          "author": "Josh Woodward"
+        },
+        {
+          "role": "辅来源",
+          "site": "Google Gemini",
+          "url": "https://gemini.google/overview/agent/",
+          "note": "产品说明页；未标发布日期"
+        }
+      ]
+    },
+    {
+      "title": "3. sqlite-utils 4.4 增加换表前回调，作者介绍 AI 辅助设计过程",
+      "keywords": [
+        "SQLite",
+        "数据整理",
+        "回调接口"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Simon Willison’s Weblog",
+          "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+          "published": "2026-12-14 22:41:58 UTC（作者Atom源）",
+          "author": "Simon Willison"
+        },
+        {
+          "role": "辅来源",
+          "site": "Simon Willison’s Weblog",
+          "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+          "published": "2026-12-14 23:52:55 UTC（作者Atom源）",
+          "author": "Simon Willison"
+        }
+      ]
+    },
+    {
+      "title": "4. DeepSeek 更新 V4.1-Flash-1214，强化长程任务与电脑操作",
+      "keywords": [
+        "DeepSeek",
+        "模型更新",
+        "长程任务"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "DeepSeek API Docs",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+          "published": "2026-12-14（仅日期）",
+          "section": "更新日志"
+        }
+      ]
+    },
+    {
+      "title": "5. Apple 智能面向中国用户推出首批功能，部分体验接入千问",
+      "keywords": [
+        "Apple智能",
+        "千问",
+        "中国市场"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Apple 中国 Newsroom",
+          "url": "https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/?utm_source=chatgpt.com",
+          "published": "2026-12-15（页面日期）；2026-12-14 21:58:22 UTC（内嵌pubDate）",
+          "section": "新闻稿"
+        }
+      ]
+    },
+    {
+      "title": "6. 财联社援引城堡证券：Token 用量增长未同步转化为收入",
+      "keywords": [
+        "Token定价",
+        "企业支出",
+        "商业化"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "财联社",
+          "url": "https://api3.cls.cn/share/article/2561734?app=&os=android&sv=825",
+          "published": "2026-12-14 22:20（时区未注明）",
+          "author": "李莹"
+        }
+      ]
+    },
+    {
+      "title": "7. AI Now 调查护理平台算法定薪：同一班次出现不同报价",
+      "keywords": [
+        "算法定薪",
+        "护理平台",
+        "劳动成本"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "AI Now Institute",
+          "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
+          "published": "2026-12-14 12:00:00 UTC",
+          "author": "Katie J. Wells；Eric Gardner"
+        }
+      ]
+    },
+    {
+      "title": "8. 韩国央行购入350公斤本土黄金，拓宽储备采购渠道",
+      "keywords": [
+        "央行购金",
+        "韩国",
+        "实物黄金"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "EDAILY",
+          "url": "https://zh.edaily.co.kr/news/eda202612145539/",
+          "published": "2026-12-14 18:00:04（时区未注明）",
+          "author": "Jang Young-eun",
+          "section": "宏观·财政"
+        }
+      ]
+    },
+    {
+      "title": "9. 中欧领导人在迈阿密会面，双方通报强调经贸对话与乌克兰问题",
+      "keywords": [
+        "中欧关系",
+        "经贸对话",
+        "乌克兰"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "求是网 · 新华社报道",
+          "url": "https://www.qstheory.net/20261214/06b12aa5b60a46d9953bbed00f1b7a95/c.html",
+          "published": "2026-12-14 10:08:31（时区未注明）",
+          "author": "杨依军；高山"
+        },
+        {
+          "role": "辅来源",
+          "site": "欧洲理事会",
+          "url": "https://www.consilium.europa.eu/hr/press/press-releases/2026/12/13/joint-read-out-from-president-antonio-costa-and-president-ursula-von-der-leyen-following-their-meeting-with-president-xi-jinping-miami-13-december-2026/",
+          "published": "2026-12-13 19:25（时区未注明）",
+          "note": "背景对照：欧方会后通报；页尾标注12月14日修改"
+        }
+      ]
+    },
+    {
+      "title": "10. 三部门公布消费税调整，部分品目改在零售环节征收",
+      "keywords": [
+        "消费税",
+        "零售环节",
+        "政策调整"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "财政部 · 税政司",
+          "url": "https://szs.mof.gov.cn/zhengcefabu/202612/t20261214_4006479.htm",
+          "published": "2026-12-14（网页发布日期）",
+          "note": "2026年第31号公告，落款12月13日"
+        },
+        {
+          "role": "辅来源",
+          "site": "人民日报客户端",
+          "url": "https://www.peopleapp.com/column/30053768626-500007830584",
+          "published": "2026-12-14 16:05（时区未注明）",
+          "author": "曲哲涵；王观"
+        }
+      ]
+    },
+    {
+      "title": "11. 内地与澳门跨境支付通按公告于12月14日上线",
+      "keywords": [
+        "跨境支付",
+        "澳门",
+        "支付互联"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "吉林省地方金融管理局 · 联合公告转载",
+          "url": "https://jr.jl.gov.cn/jrzx/jrdt/jgdt/202612/t20261214_3694587.html",
+          "published": "2026-12-14 09:40:09（时区未注明）"
+        },
+        {
+          "role": "辅来源",
+          "site": "澳门政府 · 澳门金融管理局",
+          "url": "https://www.gov.mo/zh-hans/news/957159/?noredirect=zh_hans",
+          "published": "2026-12-11 17:30（时区未注明）",
+          "note": "较早预告，作为实施范围背景"
+        }
+      ]
+    }
   ]
 }
