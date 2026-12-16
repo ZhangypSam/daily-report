@@ -15135,5 +15135,210 @@
         }
       ]
     }
+  ],
+  "2026-12-16": [
+    {
+      "title": "1. Lyria 4 加入分段与分轨编辑，音乐生成走向反复修改",
+      "keywords": [
+        "音乐生成",
+        "分轨编辑",
+        "Lyria 4"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Google · The Keyword",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+          "published": "2026-12-15 18:00:00 UTC",
+          "author": "The Lyria Team"
+        }
+      ]
+    },
+    {
+      "title": "2. Sprites 2 发布，Datasette Agent 演示沙箱代码执行",
+      "keywords": [
+        "代码沙箱",
+        "Sprites 2",
+        "Datasette"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Fly.io",
+          "url": "https://fly.io/blog/sprites-2/",
+          "published": "2026-12-15（仅日期，未列时区）",
+          "author": "Daniel Botha"
+        },
+        {
+          "role": "辅来源",
+          "site": "Simon Willison’s Weblog",
+          "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+          "published": "2026-12-15 23:54:07 UTC（作者Atom源；原页仅显示当地时间）",
+          "author": "Simon Willison"
+        },
+        {
+          "role": "辅来源",
+          "site": "Fly.io 文档",
+          "url": "https://docs.fly.io/sprites/sprites-2/overview"
+        }
+      ]
+    },
+    {
+      "title": "3. 近期榜单发现：Decepticon 提供自主红队代理工作区",
+      "keywords": [
+        "安全测试",
+        "红队代理",
+        "Decepticon"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub · BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "note": "本期日榜第1位；2026-12-16 09:05:39 北京时间采样，非项目发布日期"
+        },
+        {
+          "role": "辅来源",
+          "site": "GitHub Trending 日榜",
+          "url": "https://github.com/trending?since=daily",
+          "note": "排名与增量属于GitHub榜单口径，不等于全网热度或严格滚动24小时"
+        }
+      ]
+    },
+    {
+      "title": "4. Google 发布 Gemini Decision 2，用概率分数处理多模态判断",
+      "keywords": [
+        "决策模型",
+        "多模态",
+        "概率评分"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Google · The Keyword",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "published": "2026-12-15 21:00:00 UTC",
+          "author": "Felix Yu、Sarah McCarthy"
+        }
+      ]
+    },
+    {
+      "title": "5. comma 发布 openpilot 1.0，强调持续驾驶员监控",
+      "keywords": [
+        "辅助驾驶",
+        "驾驶员监控",
+        "openpilot"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "comma.ai",
+          "url": "https://blog.comma.ai/openpilot1.0/",
+          "published": "2026-12-15 11:02:00 -08:00",
+          "author": "comma.ai"
+        }
+      ]
+    },
+    {
+      "title": "6. ElevTalk 创始人谈语音模型商业化：已有三个付费部署客户",
+      "keywords": [
+        "语音模型",
+        "付费部署",
+        "创业访谈"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "极客公园",
+          "url": "https://www.geekpark.net/news/375408",
+          "published": "2026-12-15 15:09:50 +08:00（页面内嵌发布时间）",
+          "author": "拉风的极客"
+        }
+      ]
+    },
+    {
+      "title": "7. 复兴岛燎原社区启动，聚焦 AI 团队孵化与资源供给",
+      "keywords": [
+        "AI创业",
+        "企业孵化",
+        "燎原社区"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "上观新闻 · 上海杨浦官方内容",
+          "url": "https://www.jfdaily.com/sgh/detail?id=4112611",
+          "published": "2026-12-15 20:36:46（页面未标时区）",
+          "author": "宋玥"
+        }
+      ]
+    },
+    {
+      "title": "8. 俄乌启动新一轮换俘，双方通报首批各释放500人",
+      "keywords": [
+        "俄乌",
+        "战俘交换",
+        "人道调解"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华网",
+          "url": "https://www2.xinhuanet.com/20261216/413955bce7ed41ffbfcd10cd60e8ecd9/c.html",
+          "published": "2026-12-16 00:00:53（页面未标时区）",
+          "author": "郑冬睿"
+        }
+      ]
+    },
+    {
+      "title": "9. 国际刑事法院呼吁欧盟保障银行服务与运作独立",
+      "keywords": [
+        "国际刑事法院",
+        "欧盟",
+        "制裁应对"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/europe/icc-urges-eu-to-act-now-to-shield-court-from-us-sanctions/4159828",
+          "published": "2026-12-15（仅日期；元数据时间未列时区）",
+          "author": "Melike Pala"
+        }
+      ]
+    },
+    {
+      "title": "10. 11月经济数据发布：工业增长与投资、消费表现分化",
+      "keywords": [
+        "工业生产",
+        "消费",
+        "固定资产投资"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "国家统计局",
+          "url": "https://www.stats.gov.cn/sj/xwfbh/fbhwd/202612/t20261215_1966084.html",
+          "published": "2026-12-15 10:00（页面未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "11. 加拿大央行提示 AI 融资关联与表外承诺的传导风险",
+      "keywords": [
+        "AI融资",
+        "金融稳定",
+        "加拿大央行"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Bank of Canada",
+          "url": "https://www.bankofcanada.ca/2026/12/financial-stability-in-the-age-of-ai/",
+          "published": "2026-12-15（仅日期）",
+          "author": "Tiff Macklem"
+        }
+      ]
+    }
   ]
 }
