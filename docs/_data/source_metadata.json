@@ -15340,5 +15340,250 @@
         }
       ]
     }
+  ],
+  "2026-12-18": [
+    {
+      "title": "1. OpenCode 2.6.0 将桌面界面迁至 Rune，并调整插件兼容性",
+      "keywords": [
+        "编程代理",
+        "桌面应用",
+        "插件迁移"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "OpenCode",
+          "url": "https://opencode.ai/changelog/v2.6.0",
+          "published": "2026-12-17（原文仅日期，未注明时区）",
+          "section": "Changelog"
+        }
+      ]
+    },
+    {
+      "title": "2. Datasette 正则增强插件加入 Agent 提示与变更预览",
+      "keywords": [
+        "数据处理",
+        "正则表达式",
+        "代理提示"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Simon Willison’s Weblog",
+          "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+          "published": "2026-12-17 01:02:01 UTC（作者 RSS；原网页显示 01:02，未另标时区）",
+          "author": "Simon Willison",
+          "section": "Release"
+        }
+      ]
+    },
+    {
+      "title": "3. Simon Willison 展示用 GPT 制作地形比较工具的实践",
+      "keywords": [
+        "生成式编程",
+        "地形可视化",
+        "提示过程"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Simon Willison’s Weblog",
+          "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+          "published": "2026-12-17 22:32:19 UTC（作者 RSS；网页显示 22:32）",
+          "author": "Simon Willison",
+          "section": "Tool"
+        }
+      ]
+    },
+    {
+      "title": "4. 近期榜单发现：OpenAI 插件示例库整理技能与连接器结构",
+      "keywords": [
+        "插件示例",
+        "技能组织",
+        "Codex"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub · openai/plugins",
+          "url": "https://github.com/openai/plugins",
+          "note": "无本期新发布声明；榜单采样 2026-12-18 01:00:13 UTC"
+        },
+        {
+          "role": "辅来源",
+          "site": "GitHub Trending",
+          "url": "https://github.com/trending?since=daily",
+          "note": "公开日榜采样 2026-12-18 01:00:13 UTC；排名为当时榜单位置，不是新发布日期。"
+        }
+      ]
+    },
+    {
+      "title": "5. 近期榜单发现：Gemini skills 汇集 API 开发上下文",
+      "keywords": [
+        "Gemini",
+        "开发技能",
+        "上下文"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub · google-gemini/gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills",
+          "note": "无本期新发布声明；榜单采样 2026-12-18 01:00:13 UTC"
+        },
+        {
+          "role": "辅来源",
+          "site": "GitHub Trending",
+          "url": "https://github.com/trending?since=daily",
+          "note": "公开日榜采样 2026-12-18 01:00:13 UTC；排名为当时榜单位置，不是新发布日期。"
+        }
+      ]
+    },
+    {
+      "title": "6. Mistral 发布 Mistral 5 Nano 与 Flash 开放权重预览",
+      "keywords": [
+        "开放权重",
+        "混合专家",
+        "模型预览"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "published": "2026-12-17 12:00:06 UTC（原文结构化发布时间）",
+          "author": "Mistral",
+          "section": "Research"
+        }
+      ]
+    },
+    {
+      "title": "7. Anthropic 发布 Claude Conjectures，并提出最高一亿美元研究资助",
+      "keywords": [
+        "科学假说",
+        "生物研究",
+        "研究资助"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Anthropic",
+          "url": "https://www.anthropic.com/conjectures",
+          "published": "2026-12-17（原文仅日期，未注明时区）",
+          "author": "Science Team",
+          "section": "Announcements"
+        }
+      ]
+    },
+    {
+      "title": "8. Pangram 承认误报案例，其 AI 文本检测悬赏被领取",
+      "keywords": [
+        "文本检测",
+        "误报",
+        "验证机制"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Pangram",
+          "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+          "published": "2026-12-17（原文发布日期）；更新 2026-12-17 21:48:58 UTC",
+          "author": "Max Spero",
+          "section": "News"
+        }
+      ]
+    },
+    {
+      "title": "9. 埃森哲季度新签订单 214.5 亿美元，AI 商机仍需区分收入归属",
+      "keywords": [
+        "企业服务",
+        "订单",
+        "AI商业化"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Accenture",
+          "url": "https://newsroom.accenture.com/news/2026/accenture-reports-first-quarter-fiscal-2027-results",
+          "published": "2026-12-17（公司财报；网页 06:39 未注明时区）"
+        },
+        {
+          "role": "辅来源",
+          "site": "Accenture 官方财报 PDF",
+          "url": "https://newsroom.accenture.com/content/1qfy27-earnings/accenture-reports-first-quarter-fiscal-2027-results.pdf",
+          "published": "2026-12-17；报告期截至2026-11-30"
+        }
+      ]
+    },
+    {
+      "title": "10. 黄金观察：中新经纬访谈区分央行储备调仓与个人投资",
+      "keywords": [
+        "央行储备",
+        "黄金配置",
+        "投资周期"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "中新经纬",
+          "url": "https://www.jwview.com/jingwei/html/12-17/700976.shtml",
+          "published": "2026-12-17 12:17:14（原站未标时区；聚合 RSS 对应 04:17:14 UTC）",
+          "author": "李自曼",
+          "section": "原创"
+        }
+      ]
+    },
+    {
+      "title": "11. 商务部称将落实中美吉隆坡经贸安排进一步延期",
+      "keywords": [
+        "中美关系",
+        "经贸安排",
+        "延期"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华网",
+          "url": "https://www2.xinhuanet.com/20261217/78f690402f8048b58179d80e3809b457/c.html",
+          "published": "2026-12-17 17:16:05（原站显示，未另注明时区）",
+          "author": "黄韬铭、谢希瑶",
+          "section": "时政"
+        }
+      ]
+    },
+    {
+      "title": "12. 欧洲央行加息 25 个基点，存款机制利率将升至 2.75%",
+      "keywords": [
+        "欧洲央行",
+        "利率",
+        "通胀"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "欧洲中央银行",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+          "published": "2026-12-17（决议日期）；新利率 12 月 23 日生效",
+          "section": "Press release"
+        }
+      ]
+    },
+    {
+      "title": "13. 欧盟委员会对 TikTok 作出 19.1 亿欧元罚款决定",
+      "keywords": [
+        "平台监管",
+        "数字服务法",
+        "TikTok"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "欧盟委员会",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act?hl=zh-CN",
+          "published": "2026-12-17（原文 Publication 日期，未注明时区）",
+          "section": "Press release"
+        }
+      ]
+    }
   ]
 }
