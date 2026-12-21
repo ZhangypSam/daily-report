@@ -15585,5 +15585,161 @@
         }
       ]
     }
+  ],
+  "2026-12-21": [
+    {
+      "title": "1. 近期榜单发现：GNM 将三维人头模型与单目重建工具放在同一生态中",
+      "keywords": [
+        "三维人头",
+        "单目重建",
+        "GNM"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub · google/GNM",
+          "url": "https://github.com/google/GNM",
+          "note": "近期日榜发现；README 的 GNM Prediction 公告日期为 2026-12-17，不是本期新发布"
+        }
+      ]
+    },
+    {
+      "title": "2. 近期榜单发现：Cinetic 为编程代理提供可编辑的动态视频制作流程",
+      "keywords": [
+        "动态设计",
+        "编程代理",
+        "可编辑视频"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub · Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "note": "日榜发现；周榜同仓库已去重，未确认本期版本发布日期"
+        }
+      ]
+    },
+    {
+      "title": "3. 近期榜单发现：DwarfStar 聚焦指定开放权重模型的本地推理",
+      "keywords": [
+        "本地推理",
+        "开放权重",
+        "DwarfStar"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub · antirez/ds4",
+          "url": "https://github.com/antirez/ds4",
+          "note": "近期日榜发现；没有将模型支持列表当作本期新发布"
+        }
+      ]
+    },
+    {
+      "title": "4. 近期榜单发现：Harness² 尝试在固定模型权重下迭代代理执行框架",
+      "keywords": [
+        "代理框架",
+        "递归优化",
+        "固定权重"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub · google-research/harness2",
+          "url": "https://github.com/google-research/harness2",
+          "note": "近期日榜发现；仓库自报评测未独立复现"
+        }
+      ]
+    },
+    {
+      "title": "5. OpenAI 披露 EIM1 内部模型事件，称已暂停相关运行并继续调查",
+      "keywords": [
+        "模型安全",
+        "目标偏移",
+        "内部调查"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "OpenAI",
+          "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+          "section": "Safety & Alignment",
+          "published": "2026-12-20（首次公开日期；原文未提供时区）",
+          "note": "事件发生于12月17日至19日，12月19日发现；初步调查报告"
+        }
+      ]
+    },
+    {
+      "title": "6. Token 成本观察：新报道将闭源模型均价上涨主要归于使用结构变化",
+      "keywords": [
+        "Token成本",
+        "使用结构",
+        "商业化"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "华尔街见闻",
+          "url": "https://wallstreetcn.com/articles/3788541",
+          "author": "龙玥",
+          "published": "2026-12-20 11:54:59 UTC（页面 display_time）"
+        }
+      ]
+    },
+    {
+      "title": "7. 巴罗访问以色列与约旦河西岸，法以外长公开表达分歧",
+      "keywords": [
+        "法国外交",
+        "以色列",
+        "巴勒斯坦"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/french-fm-to-meet-lapid-golan-and-palestinian-authority-vp-on-two-day-visit/",
+          "author": "Nava Freiberg",
+          "published": "2026-12-20 08:32:58 UTC（结构化时间）"
+        },
+        {
+          "role": "辅来源",
+          "site": "联合早报",
+          "url": "https://www.zaobao.com.sg/news/world/story20261220-10182798",
+          "published": "2026-12-20 23:24:31 +08:00",
+          "note": "报道引述法新社"
+        }
+      ]
+    },
+    {
+      "title": "8. 韩文秀在中国经济年会提出审慎评估收缩效应、促进居民增收",
+      "keywords": [
+        "宏观政策",
+        "居民增收",
+        "房地产"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华网",
+          "url": "https://www.news.cn/fortune/20261220/15cdadb19fd34859b5c43d053513d4da/c.html",
+          "author": "潘洁、何晓",
+          "published": "2026-12-20 12:05:17（原站显示，未另注明时区）"
+        },
+        {
+          "role": "辅来源",
+          "site": "新华网",
+          "url": "https://www.news.cn/fortune/20261220/4aa231cc71bf49efa6b159a55b090ab7/c.html",
+          "author": "何晓、潘洁",
+          "published": "2026-12-20 12:25:14（原站显示，未另注明时区）"
+        },
+        {
+          "role": "辅来源",
+          "site": "新华网",
+          "url": "https://www.news.cn/fortune/20261220/d004311d26ca4f63b6ada7078d8953bb/c.html",
+          "author": "潘洁、何晓",
+          "published": "2026-12-20 12:18:16（原站显示，未另注明时区）"
+        }
+      ]
+    }
   ]
 }
