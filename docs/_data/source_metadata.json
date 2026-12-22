@@ -15741,5 +15741,191 @@
         }
       ]
     }
+  ],
+  "2026-12-22": [
+    {
+      "title": "1. Google Antigravity 推出 Android 与 iOS 原生客户端",
+      "keywords": [
+        "移动代理",
+        "远程开发",
+        "Antigravity"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Google Antigravity",
+          "url": "https://antigravity.google/blog/antigravity-mobile/",
+          "published": "2026-12-21 18:00 UTC"
+        }
+      ]
+    },
+    {
+      "title": "2. 近期榜单发现：VoiceStudio 集成本地语音制作与模型管理",
+      "keywords": [
+        "本地语音",
+        "配音转录",
+        "模型许可"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub · debpalash/VoiceStudio",
+          "url": "https://github.com/debpalash/VoiceStudio",
+          "note": "本期日榜采样 2026-12-22 01:05:14 UTC；非新版本发布日期"
+        },
+        {
+          "role": "辅来源",
+          "site": "GitHub Trending 日榜",
+          "url": "https://github.com/trending?since=daily",
+          "note": "本期日榜采样 2026-12-22 01:05:14 UTC；非新版本发布日期"
+        }
+      ]
+    },
+    {
+      "title": "3. 近期榜单发现：anarlog 将会议笔记保存在本地 SQLite",
+      "keywords": [
+        "会议笔记",
+        "本地转录",
+        "数据存储"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub · fastrepl/anarlog",
+          "url": "https://github.com/fastrepl/anarlog",
+          "note": "本期日榜采样 2026-12-22 01:05:14 UTC；非新版本发布日期"
+        },
+        {
+          "role": "辅来源",
+          "site": "GitHub Trending 日榜",
+          "url": "https://github.com/trending?since=daily",
+          "note": "本期日榜采样 2026-12-22 01:05:14 UTC；非新版本发布日期"
+        }
+      ]
+    },
+    {
+      "title": "4. Anthropic 发布 Opus 5.6 与 Sonnet 5.6，并强化高风险用途限制",
+      "keywords": [
+        "Claude",
+        "模型发布",
+        "使用边界"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Anthropic",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "published": "2026-12-21（原文仅日期，未标时区）",
+          "section": "Announcements"
+        }
+      ]
+    },
+    {
+      "title": "5. OpenAI 推出 Voyager 合作计划，首个模型为 GPT-Ada",
+      "keywords": [
+        "Voyager",
+        "GPT-Ada",
+        "机构合作"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "OpenAI",
+          "url": "https://openai.com/index/voyager/",
+          "published": "官方社区公告 2026-12-21 15:39:40 UTC；主页未显示独立发布时间"
+        },
+        {
+          "role": "辅来源",
+          "site": "OpenAI Developer Community",
+          "url": "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596",
+          "section": "Announcements",
+          "author": "sps",
+          "posted": "2026-12-21 15:39:40 UTC"
+        }
+      ]
+    },
+    {
+      "title": "6. NVIDIA 与 SpaceXSI 加入 Frontier Model Forum",
+      "keywords": [
+        "行业协作",
+        "AI安全",
+        "FMF"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Frontier Model Forum",
+          "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+          "published": "2026-12-21 17:35:37 UTC"
+        }
+      ]
+    },
+    {
+      "title": "7. DeepSeek 按量收费传闻：第一财经称官方暂未回应",
+      "keywords": [
+        "DeepSeek",
+        "按量付费",
+        "商业化"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "第一财经",
+          "url": "https://m.yicai.com/news/103500267.html",
+          "published": "2026-12-21 23:08:30（页面时间，未标时区）",
+          "author": "刘晓洁"
+        }
+      ]
+    },
+    {
+      "title": "8. 何立峰会见日本关西经济界访华团，双方谈经贸合作",
+      "keywords": [
+        "中日关系",
+        "关西经济界",
+        "经贸交流"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华网",
+          "url": "https://www2.xinhuanet.com/politics/20261221/3912a28f59ab4ea0bd76142047542600/c.html",
+          "published": "2026-12-21 20:14:07（页面时间，未标时区）",
+          "section": "时政"
+        }
+      ]
+    },
+    {
+      "title": "9. 世界银行预计中国 2026 年增长 4.5%，强调投资于人",
+      "keywords": [
+        "中国经济",
+        "世行预测",
+        "内需"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "世界银行",
+          "url": "https://www.worldbank.org/en/news/press-release/2026/12/21/investing-in-people-to-unlock-demand-and-opportunity-china-economic-update",
+          "published": "2026-12-21 01:28:51 UTC（网页 published-time）"
+        }
+      ]
+    },
+    {
+      "title": "10. 两部门披露下达 36.6 亿元冬春生活救助资金",
+      "keywords": [
+        "财政救助",
+        "冬春保障",
+        "资金监管"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "财政部",
+          "url": "https://zyhj.mof.gov.cn/gzdt/202612/t20261221_4007015.htm",
+          "published": "2026-12-21（页面日期；PubDate 为 10:46:00，未标时区）",
+          "section": "自然资源和生态环境司 · 工作动态"
+        }
+      ]
+    }
   ]
 }
