@@ -15927,5 +15927,171 @@
         }
       ]
     }
+  ],
+  "2026-12-23": [
+    {
+      "title": "1. 近期榜单发现：NVIDIA NOCA 用于隔离环境中的计算机操作代理实验",
+      "keywords": [
+        "NOCA",
+        "计算机代理",
+        "隔离环境"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub · NVIDIA/NOCA",
+          "url": "https://github.com/NVIDIA/NOCA",
+          "note": "本期日榜采样：2026-12-23 01:14:54 UTC；近期榜单发现，非项目发布日期"
+        },
+        {
+          "role": "辅来源",
+          "site": "GitHub Trending",
+          "url": "https://github.com/trending?since=daily",
+          "note": "日榜采样，非新发布证据"
+        }
+      ]
+    },
+    {
+      "title": "2. llm-anthropic 0.32 增加 Claude Opus 5.6 与 Sonnet 5.6 适配",
+      "keywords": [
+        "LLM插件",
+        "Claude",
+        "版本适配"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Simon Willison’s Weblog",
+          "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+          "published": "2026-12-22 23:53（页面未标时区；作者RSS为23:53:09 UTC）",
+          "author": "Simon Willison"
+        },
+        {
+          "role": "辅来源",
+          "site": "GitHub · simonw/llm-anthropic",
+          "url": "https://github.com/simonw/llm-anthropic/releases/tag/0.32",
+          "note": "0.32 正式发布说明"
+        }
+      ]
+    },
+    {
+      "title": "3. Mistral 宣布 Discovery 科研团队，强调开放模型与科学工具",
+      "keywords": [
+        "Mistral",
+        "科研合作",
+        "开放模型"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-discovery/",
+          "published": "2026-12-22（原文仅日期，未标时区）",
+          "author": "Mistral"
+        }
+      ]
+    },
+    {
+      "title": "4. Google 访谈披露 Gemini 后训练与代理行为评估思路",
+      "keywords": [
+        "Gemini",
+        "后训练",
+        "代理评估"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Google · The Keyword",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+          "published": "2026-12-22 19:20 UTC",
+          "author": "News from Google Team"
+        }
+      ]
+    },
+    {
+      "title": "5. 黄龙岛推出 AI 权益支持，把工具使用与海岛共建任务结合",
+      "keywords": [
+        "黄龙岛",
+        "千问办公",
+        "应用场景"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "橙柿互动 · 都市快报",
+          "url": "https://www.dskb.cn/articles/2026-12-22/8cBClD6uQyi",
+          "published": "2026-12-22 13:42:05 +08:00（页面UTC字段换算）",
+          "author": "沈积慧"
+        }
+      ]
+    },
+    {
+      "title": "6. 中新经纬报道现货黄金盘中跌破每盎司 3590 美元",
+      "keywords": [
+        "现货黄金",
+        "价格波动",
+        "观点边界"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "中新经纬",
+          "url": "https://www.jwview.com/jingwei/html/12-22/701539.shtml",
+          "published": "2026-12-22 15:55:57（页面未标时区）",
+          "section": "视界 · 宅男财经"
+        }
+      ]
+    },
+    {
+      "title": "7. 外交部回应欧盟乳制品 WTO 磋商请求，称应对话处理分歧",
+      "keywords": [
+        "乳制品",
+        "WTO",
+        "中欧贸易"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "中华人民共和国外交部",
+          "url": "https://www.fmprc.gov.cn/wjdt_674879/fyrbt_674889/202612/t20261222_12084355.shtml",
+          "published": "2026-12-22 18:42（页面未标时区）",
+          "section": "例行记者会"
+        }
+      ]
+    },
+    {
+      "title": "8. 美国 12 月消费者信心指数回落至 92.2",
+      "keywords": [
+        "消费者信心",
+        "美国经济",
+        "调查数据"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "The Conference Board",
+          "url": "https://www.conference-board.org/topics/consumer-confidence/?os=dioCDbCxO1a",
+          "published": "2026-12-22（新闻稿更新日期，未列具体时区）",
+          "section": "US Consumer Confidence"
+        }
+      ]
+    },
+    {
+      "title": "9. 京东回应决定向追觅注资，金额与股权安排未披露",
+      "keywords": [
+        "京东",
+        "追觅",
+        "企业融资"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新浪财经 · 新浪科技",
+          "url": "https://wap.cj.sina.cn/7x24/5296547",
+          "published": "2026-12-22 17:08:17（页面未标时区）",
+          "section": "7×24快讯"
+        }
+      ]
+    }
   ]
 }
