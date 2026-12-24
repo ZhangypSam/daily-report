@@ -16093,5 +16093,155 @@
         }
       ]
     }
+  ],
+  "2026-12-24": [
+    {
+      "title": "1. 近期榜单发现｜MLflow 把代理调试和成本控制放到一起",
+      "keywords": [
+        "MLflow",
+        "代理评估",
+        "成本管理"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub · mlflow/mlflow",
+          "url": "https://github.com/mlflow/mlflow",
+          "note": "GitHub Trending 日榜第 1 位，2026-12-24 01:02:54 UTC 采样，仅表示榜单发现，不代表发布日"
+        }
+      ]
+    },
+    {
+      "title": "2. 近期榜单发现｜vLLM 聚焦大语言模型推理服务",
+      "keywords": [
+        "vLLM",
+        "推理服务",
+        "内存效率"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub · vllm-project/vllm",
+          "url": "https://github.com/vllm-project/vllm",
+          "note": "GitHub Trending 日榜第 8 位，2026-12-24 01:02:54 UTC 采样，仅表示榜单发现，不代表发布日"
+        }
+      ]
+    },
+    {
+      "title": "3. 近期榜单发现｜阿里开源代码审查工具结合规则检查与模型评审",
+      "keywords": [
+        "代码审查",
+        "规则检查",
+        "行级评论"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub · alibaba/open-code-review",
+          "url": "https://github.com/alibaba/open-code-review",
+          "note": "GitHub Trending 日榜第 21 位，2026-12-24 01:02:54 UTC 采样，仅表示榜单发现，不代表发布日"
+        }
+      ]
+    },
+    {
+      "title": "4. Baseten 介绍决策模型如何跳过逐字生成",
+      "keywords": [
+        "决策模型",
+        "预填充",
+        "模型路由"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Baseten",
+          "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+          "author": "Philip Kiely、Michael Feil",
+          "published": "2026-12-23 17:06:31+00:00"
+        }
+      ]
+    },
+    {
+      "title": "5. Boris Cherny 回顾 Claude Code 团队为何缩短规划周期",
+      "keywords": [
+        "Claude",
+        "产品规划",
+        "开发迭代"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Simon Willison’s Weblog",
+          "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+          "author": "Simon Willison",
+          "published": "2026-12-23 10:29:47 UTC"
+        }
+      ]
+    },
+    {
+      "title": "6. 上海公布 AI 初创微型企业词元补贴额度",
+      "keywords": [
+        "上海",
+        "词元补贴",
+        "微型企业"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新浪财经（转自上海证券报微信公众号）",
+          "url": "https://finance.sina.com.cn/roll/2026-12-23/doc-inkfawrh7743151.shtml",
+          "published": "2026-12-23 11:50:00+08:00"
+        }
+      ]
+    },
+    {
+      "title": "7. AI 带货视频标注生成方式后，商家还要查什么",
+      "keywords": [
+        "AI带货",
+        "声音授权",
+        "商家审核"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新浪财经（转自光明网）",
+          "url": "https://finance.sina.com.cn/china/2026-12-23/doc-inkfcifa7694218.shtml",
+          "published": "2026-12-23 16:00:00+08:00"
+        }
+      ]
+    },
+    {
+      "title": "8. 芬兰空军在中部拦截疑似无人机，来源仍在调查",
+      "keywords": [
+        "芬兰",
+        "空域",
+        "拦截"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Yle News",
+          "url": "https://yle.fi/a/74-20263893",
+          "author": "Ronan Browne、Merja Siirilä",
+          "published": "2026-12-23 13:51:42+02:00"
+        }
+      ]
+    },
+    {
+      "title": "9. 建筑工具不断更新，造价为何难降",
+      "keywords": [
+        "建筑业",
+        "生产率",
+        "材料成本"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Construction Physics",
+          "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+          "author": "Brian Potter",
+          "published": "2026-12-23 14:05:51.343 UTC"
+        }
+      ]
+    }
   ]
 }
