@@ -16243,5 +16243,110 @@
         }
       ]
     }
+  ],
+  "2026-12-25": [
+    {
+      "title": "1. 近期榜单发现｜Gemini DemoLab 把原始资料核对写进研究流程",
+      "keywords": [
+        "Gemini",
+        "多代理研究",
+        "引用核查"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "url": "https://github.com/google-gemini/demolab",
+          "site": "GitHub · google-gemini/demolab",
+          "note": "GitHub Trending 日榜第 2 位，2026-12-25 01:01:13 UTC 采样，项目发布日期未据此判定。",
+          "author": "google-gemini"
+        }
+      ]
+    },
+    {
+      "title": "2. 近期榜单发现｜Orca 让开发者从工单发起修复，再接手审查",
+      "keywords": [
+        "Orca",
+        "工单",
+        "代码审查"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "url": "https://github.com/stablyai/orca",
+          "site": "GitHub · stablyai/orca",
+          "note": "GitHub Trending 日榜第 6 位，2026-12-25 01:01:13 UTC 采样，项目发布日期未据此判定。",
+          "author": "stablyai"
+        }
+      ]
+    },
+    {
+      "title": "3. 近期榜单发现｜LiteLLM 用一套接口调用多家模型并跟踪支出",
+      "keywords": [
+        "LiteLLM",
+        "模型网关",
+        "支出跟踪"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "url": "https://github.com/BerriAI/litellm",
+          "site": "GitHub · BerriAI/litellm",
+          "note": "GitHub Trending 日榜第 11 位，2026-12-25 01:01:13 UTC 采样，项目发布日期未据此判定。",
+          "author": "BerriAI"
+        }
+      ]
+    },
+    {
+      "title": "4. 近期榜单发现｜Monty 让开发者指定生成的 Python 代码能访问什么",
+      "keywords": [
+        "Monty",
+        "Python",
+        "沙箱"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "url": "https://github.com/pydantic/monty",
+          "site": "GitHub · pydantic/monty",
+          "note": "GitHub Trending 日榜第 16 位，2026-12-25 01:01:13 UTC 采样，项目发布日期未据此判定。",
+          "author": "pydantic"
+        }
+      ]
+    },
+    {
+      "title": "5. Codex 用户反馈音乐创作中难以取得可编辑的 MIDI",
+      "keywords": [
+        "Codex",
+        "MIDI",
+        "用户反馈"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "url": "https://github.com/openai/codex/issues/70477",
+          "site": "GitHub · openai/codex",
+          "author": "jasonaicardi",
+          "posted": "2026-12-24 06:42:47 UTC",
+          "section": "Issues"
+        }
+      ]
+    },
+    {
+      "title": "6. Manton Reece 讨论 AI 降低开发成本后，用户还会为什么付费",
+      "keywords": [
+        "应用商店",
+        "开发成本",
+        "订阅"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+          "site": "Manton Reece",
+          "author": "Manton Reece",
+          "published": "2026-12-24 10:38:46 UTC−06:00"
+        }
+      ]
+    }
   ]
 }
