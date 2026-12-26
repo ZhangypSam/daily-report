@@ -16348,5 +16348,232 @@
         }
       ]
     }
+  ],
+  "2026-12-26": [
+    {
+      "title": "1. 近期榜单发现｜Horizon 按阅读目的筛选和整理新闻",
+      "keywords": [
+        "Horizon",
+        "新闻去重",
+        "阅读偏好"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub",
+          "url": "https://github.com/Thysrael/Horizon",
+          "author": "Thysrael",
+          "section": "项目 README",
+          "note": "GitHub Trending 日榜第1位，采样于 2026-12-26 01:00:25 UTC，仅代表榜单发现，不代表项目发布。"
+        }
+      ]
+    },
+    {
+      "title": "2. 近期榜单发现｜DSH Go 让手机和电脑上的编程助手共用任务板",
+      "keywords": [
+        "DSH Go",
+        "多代理",
+        "任务分工"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "author": "ccch1mneyyy",
+          "section": "项目 README",
+          "note": "GitHub Trending 日榜第2位，采样于 2026-12-26 01:00:25 UTC，仅代表榜单发现，不代表项目发布。"
+        }
+      ]
+    },
+    {
+      "title": "3. 近期榜单发现｜UI UX Pro Max 根据项目需求生成设计规范",
+      "keywords": [
+        "设计规范",
+        "界面设计",
+        "项目需求"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "author": "nextlevelbuilder",
+          "section": "项目 README",
+          "note": "GitHub Trending 日榜第6位，采样于 2026-12-26 01:00:25 UTC，仅代表榜单发现，不代表项目发布。"
+        }
+      ]
+    },
+    {
+      "title": "4. 近期榜单发现｜Agent Sprite Forge 从一张定稿图制作角色动作序列",
+      "keywords": [
+        "角色动画",
+        "游戏美术",
+        "动作序列"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "author": "0x0funky",
+          "section": "项目 README",
+          "note": "GitHub Trending 日榜第14位，采样于 2026-12-26 01:00:25 UTC，仅代表榜单发现，不代表项目发布。"
+        }
+      ]
+    },
+    {
+      "title": "5. 近期榜单发现｜T3 Code 让开发者在手机上接续电脑里的代码审查",
+      "keywords": [
+        "T3 Code",
+        "远程审批",
+        "工作树"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub",
+          "url": "https://github.com/pingdotgg/t3code",
+          "author": "pingdotgg",
+          "section": "项目 README",
+          "note": "GitHub Trending 日榜第15位，采样于 2026-12-26 01:00:25 UTC，仅代表榜单发现，不代表项目发布。"
+        }
+      ]
+    },
+    {
+      "title": "6. 媒体称八家模型开发商承诺年底前接受外部安全评估",
+      "keywords": [
+        "安全评估",
+        "模型治理",
+        "外部审查"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Silicon Report",
+          "url": "https://www.siliconreport.com/trump-asked-frontier-model-forum-to-hire-lawyers-the-information-reports",
+          "author": "Jules Harmon",
+          "published": "2026-12-25 13:40 UTC"
+        }
+      ]
+    },
+    {
+      "title": "7. 湖州创业者用 AI 制作童装展示视频，已与八家电商合作",
+      "keywords": [
+        "湖州",
+        "童装电商",
+        "视频制作"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "中国新闻网",
+          "url": "https://www.chinanews.com/cj/2026/12-25/10754980.shtml",
+          "author": "黄彦君、张志炜",
+          "published": "2026-12-25 22:18:33（页面未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "8. 分析师调查给出的 2027 年末金价预测中值约为每盎司 4500 美元",
+      "keywords": [
+        "黄金",
+        "分析师调查",
+        "央行购金"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "金十数据",
+          "url": "https://xnews.jin10.com/details/238586",
+          "note": "2026-12-25（调查发布日，金十页面仅显示相对时间）"
+        }
+      ]
+    },
+    {
+      "title": "9. 特朗普表示将签署美国芯片出口管制法案",
+      "keywords": [
+        "芯片出口",
+        "美国国会",
+        "贸易政策"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "SWI swissinfo.ch",
+          "url": "https://www.swissinfo.ch/chi/%E5%B7%9D%E6%99%AE%EF%BC%9A%E4%B8%8D%E4%BC%9A%E5%90%A6%E5%86%B3%E7%BE%8E%E5%9B%BD%E6%99%B6%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88/92595519",
+          "author": "法新社",
+          "published": "2026-12-25 06:20 UTC"
+        }
+      ]
+    },
+    {
+      "title": "10. 马克龙提出中东谈判应纳入海峡通航和核查问题",
+      "keywords": [
+        "法国",
+        "伊朗",
+        "霍尔木兹海峡"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华网",
+          "url": "https://www.news.cn/20261225/36374886424841258245fafb42ae3629/c.html",
+          "author": "孙毅",
+          "published": "2026-12-25 10:01:04（页面未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "11. 新华社解读财政工作会议，明年将扩大支出规模",
+      "keywords": [
+        "财政支出",
+        "民生保障",
+        "支出结构"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华网",
+          "url": "https://www.news.cn/20261225/0fdcaf99133e4bf7896ba67ed3d866eb/c.html",
+          "author": "申铖、刘慧",
+          "published": "2026-12-25 15:27:53（页面未标时区）"
+        }
+      ]
+    },
+    {
+      "title": "12. Coinbase 称公司资金被盗，未确认外界估算金额",
+      "keywords": [
+        "Coinbase",
+        "公司资金",
+        "平台漏洞"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "crypto.news",
+          "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+          "author": "Olivia Stephanie",
+          "published": "2026-12-25 13:03 UTC"
+        }
+      ]
+    },
+    {
+      "title": "13. 国家邮政局约谈中通快递，要求排查虚构寄递流程信息等问题",
+      "keywords": [
+        "中通快递",
+        "寄递信息",
+        "客户管理"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "人民日报客户端",
+          "url": "https://www.peopleapp.com/column/30053852674-500007845725",
+          "author": "国家邮政局网站",
+          "published": "2026-12-25 18:55（页面未标时区）"
+        }
+      ]
+    }
   ]
 }
