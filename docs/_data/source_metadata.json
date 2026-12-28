@@ -16838,5 +16838,123 @@
         }
       ]
     }
+  ],
+  "2026-12-28": [
+    {
+      "title": "1. WIRED 试用 Claude 小组件，把四个频道的新视频放到手机主屏",
+      "keywords": [
+        "Claude",
+        "手机小组件",
+        "YouTube"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "WIRED",
+          "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+          "author": "Reece Rogers",
+          "section": "Gear",
+          "published": "2026-12-27 05:30 UTC−05:00"
+        }
+      ]
+    },
+    {
+      "title": "2. Simon Willison 谈如何把重构、测试和文档交给编程代理一起改",
+      "keywords": [
+        "编程代理",
+        "技术债",
+        "代码重构"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Simon Willison’s Weblog",
+          "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+          "author": "Simon Willison",
+          "published": "2026-12-27 10:05:56 UTC（作者 RSS，网页标至当日）"
+        }
+      ]
+    },
+    {
+      "title": "3. 近期榜单发现｜Agent Reach 让助手读取视频字幕和代码讨论",
+      "keywords": [
+        "Agent Reach",
+        "视频字幕",
+        "GitHub"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub · Panniantong/Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "note": "GitHub Trending 日榜，2026-12-28 01:00:12 UTC 采样，第 3 名，榜示当日新增 1913 星。采样时间不代表项目发布日期"
+        }
+      ]
+    },
+    {
+      "title": "4. 近期榜单发现｜Lusor 让脚本和 AI 代理接力操作手机应用",
+      "keywords": [
+        "Lusor",
+        "真机测试",
+        "移动应用"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub · lusor-ai/lusor",
+          "url": "https://github.com/lusor-ai/lusor",
+          "note": "GitHub Trending 日榜，2026-12-28 01:00:12 UTC 采样，第 12 名，榜示当日新增 58 星。采样时间不代表项目发布日期"
+        }
+      ]
+    },
+    {
+      "title": "5. 近期榜单发现｜NVIDIA Warp 将物理模拟接入机器学习流程",
+      "keywords": [
+        "NVIDIA Warp",
+        "物理模拟",
+        "自动微分"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub · NVIDIA/warp",
+          "url": "https://github.com/NVIDIA/warp",
+          "note": "GitHub Trending 日榜，2026-12-28 01:00:12 UTC 采样，第 13 名，榜示当日新增 230 星。采样时间不代表项目发布日期"
+        }
+      ]
+    },
+    {
+      "title": "6. 韩国“全民 AI”针对洗车和小数比较答错问题调整模型",
+      "keywords": [
+        "全民 AI",
+        "推理错误",
+        "追加训练"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "韩联社",
+          "url": "https://www.yna.co.kr/view/AKR20261227046500017?section=search",
+          "author": "이학범",
+          "published": "2026-12-27 17:39 UTC+09:00"
+        }
+      ]
+    },
+    {
+      "title": "7. 中国前 11 个月规上工业企业利润同比增长 14.8%",
+      "keywords": [
+        "工业利润",
+        "电子设备",
+        "汽车制造"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "国家统计局",
+          "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html",
+          "published": "2026-12-27 09:30（网页未标时区）"
+        }
+      ]
+    }
   ]
 }
