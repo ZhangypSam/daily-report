@@ -16956,5 +16956,168 @@
         }
       ]
     }
+  ],
+  "2026-12-29": [
+    {
+      "title": "1. 近期榜单发现｜Agent WeChat 让桌面端和 AI 助手共用消息接口",
+      "keywords": [
+        "Agent WeChat",
+        "微信客户端",
+        "OpenClaw"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub · thisnick/agent-wechat",
+          "url": "https://github.com/thisnick/agent-wechat",
+          "note": "日榜采样于 2026-12-29 01:05:22 UTC，非发布日期"
+        },
+        {
+          "role": "辅来源",
+          "site": "GitHub Trending",
+          "url": "https://github.com/trending?since=daily",
+          "note": "日榜采样于 2026-12-29 01:05:22 UTC，非发布日期"
+        }
+      ]
+    },
+    {
+      "title": "2. 人工智能法草案提请全国人大常委会初次审议",
+      "keywords": [
+        "人工智能法",
+        "初次审议",
+        "分级分类"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华网",
+          "url": "https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+          "published": "2026-12-28 10:09:09（原页未标时区）",
+          "section": "时政"
+        }
+      ]
+    },
+    {
+      "title": "3. 摩尔线程拟发布训练和推理芯片，相关产品尚未产生销售收入",
+      "keywords": [
+        "摩尔线程",
+        "MTT S6000",
+        "MTT T1000"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "证券时报网",
+          "url": "https://www.stcn.com/article/detail/4399181.html",
+          "published": "2026-12-28 22:55（原页未标时区）",
+          "author": "尹靖霏",
+          "section": "公司"
+        }
+      ]
+    },
+    {
+      "title": "4. Mistral 通知部分 Vibe 沙箱用户更换凭据",
+      "keywords": [
+        "Mistral",
+        "Vibe 沙箱",
+        "凭据轮换"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+          "published": "2026-12-28 10:45:22 UTC−05:00",
+          "author": "Sergiu Gatlan"
+        }
+      ]
+    },
+    {
+      "title": "5. 国内机构发现针对 Windows 上 AI 开发环境的木马",
+      "keywords": [
+        "Windows",
+        "编程助手",
+        "算力盗用"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755870.shtml",
+          "published": "2026-12-28 11:38:33（原页未标时区）",
+          "author": "万纪玮",
+          "section": "国内新闻"
+        }
+      ]
+    },
+    {
+      "title": "6. 11 月银行 AI 项目中，37 项披露金额合计近 4 亿元",
+      "keywords": [
+        "银行采购",
+        "中标公示",
+        "AI 基础设施"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "移动支付网",
+          "url": "https://www.mpaypass.com.cn/news/202612/28093811.html",
+          "published": "2026-12-28 09:33:57 UTC+08:00",
+          "author": "木子剑",
+          "section": "业界"
+        }
+      ]
+    },
+    {
+      "title": "7. 金十数据称周一现货黄金收于每盎司 3594.34 美元",
+      "keywords": [
+        "现货黄金",
+        "美元",
+        "盎司"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "金十数据",
+          "url": "https://xnews.jin10.com/details/238624",
+          "published": "2026-12-29 日刊，按原文标题日期（原页未标时区）",
+          "section": "市场参考"
+        }
+      ]
+    },
+    {
+      "title": "8. 美联社报道美国空袭哈瓦那，古巴宣布与美国断交",
+      "keywords": [
+        "古巴",
+        "哈瓦那",
+        "外交关系"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "美联社",
+          "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+          "published": "2026-12-28 07:39:15 UTC",
+          "author": "Andrea Rodríguez、Konstantin Toropin、Megan Janetsky、Will Weissert"
+        }
+      ]
+    },
+    {
+      "title": "9. 央行公告拟于 12 月 29 日开展 2000 亿元七天期逆回购",
+      "keywords": [
+        "逆回购",
+        "公开市场",
+        "流动性"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "中新经纬",
+          "url": "https://www.jwview.com/jingwei/html/12-28/702290.shtml",
+          "published": "2026-12-28 18:18:16（原页未标时区）",
+          "section": "宅男财经"
+        }
+      ]
+    }
   ]
 }
