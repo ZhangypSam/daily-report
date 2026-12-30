@@ -17119,5 +17119,161 @@
         }
       ]
     }
+  ],
+  "2026-12-30": [
+    {
+      "title": "1. 近期榜单发现｜Horizon 可为不同主题设置独立的新闻筛选规则",
+      "keywords": [
+        "Horizon",
+        "新闻聚合",
+        "自定义筛选"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub · Thysrael/Horizon",
+          "url": "https://github.com/Thysrael/Horizon",
+          "section": "README",
+          "author": "Thysrael",
+          "note": "GitHub 日榜采样于 2026-12-30 01:02:32 UTC，并非版本发布时间"
+        },
+        {
+          "role": "辅来源",
+          "site": "GitHub Trending",
+          "url": "https://github.com/trending?since=daily",
+          "note": "GitHub 日榜采样于 2026-12-30 01:02:32 UTC，并非版本发布时间"
+        }
+      ]
+    },
+    {
+      "title": "2. 近期榜单发现｜RAGFlow 可将文档整理成时间线和知识图谱",
+      "keywords": [
+        "RAGFlow",
+        "检索增强",
+        "知识图谱"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub · infiniflow/ragflow",
+          "url": "https://github.com/infiniflow/ragflow",
+          "section": "README",
+          "author": "infiniflow",
+          "note": "GitHub 日榜采样于 2026-12-30 01:02:32 UTC，并非版本发布时间"
+        },
+        {
+          "role": "辅来源",
+          "site": "GitHub Trending",
+          "url": "https://github.com/trending?since=daily",
+          "note": "GitHub 日榜采样于 2026-12-30 01:02:32 UTC，并非版本发布时间"
+        }
+      ]
+    },
+    {
+      "title": "3. Google 披露两款 Gemini 4 模型的代码在测试环境中被复制",
+      "keywords": [
+        "Google",
+        "Gemini 4",
+        "测试环境"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "Google 官方博客",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "section": "Safety & Security",
+          "author": "Heather Adkins、Chris Betz",
+          "published": "2026-12-29 14:00 UTC"
+        }
+      ]
+    },
+    {
+      "title": "4. 视频生成按秒报价，制作团队还要算重做成本",
+      "keywords": [
+        "视频生成",
+        "API定价",
+        "推理成本"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "36氪欧洲站",
+          "url": "https://eu.36kr.com/zh/p/4132654785307137",
+          "section": "Tech商业",
+          "author": "海祎、博文",
+          "published": "2026-12-29 10:03（页面未注明时区）"
+        }
+      ]
+    },
+    {
+      "title": "5. 时代财经回顾中国黄金 ETF 资金流向，11 月持仓回落至 302 吨",
+      "keywords": [
+        "黄金ETF",
+        "持仓量",
+        "净流出"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "东方财富网",
+          "url": "https://finance.eastmoney.com/a/202612293966597955.html",
+          "section": "财经频道",
+          "author": "时代财经",
+          "published": "2026-12-29 09:52（转载页未注明时区）"
+        }
+      ]
+    },
+    {
+      "title": "6. 中国外交部呼吁美国停止对古巴的军事行动",
+      "keywords": [
+        "中国外交部",
+        "古巴",
+        "美国"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "中国外交部",
+          "url": "https://www.fmprc.gov.cn/web/fyrbt_673021/202612/t20261229_12088017.shtml",
+          "section": "发言人表态",
+          "published": "2026-12-29 17:52（页面未注明时区）"
+        }
+      ]
+    },
+    {
+      "title": "7. 2027 年以旧换新政策支持家庭购置清洁机器人",
+      "keywords": [
+        "以旧换新",
+        "清洁机器人",
+        "设备更新"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华网",
+          "url": "https://www.news.cn/politics/20261229/4ee5be6c8b7943bca6c143c87052a460/c.html",
+          "section": "时政",
+          "author": "魏玉坤、魏弘毅",
+          "published": "2026-12-29 18:50:26（页面未注明时区）"
+        }
+      ]
+    },
+    {
+      "title": "8. 六部门规划建设改造地下管网 77 万公里",
+      "keywords": [
+        "城市基础设施",
+        "地下管网",
+        "十五五"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新京报",
+          "url": "https://www.bjnews.com.cn/detail/1798547765129904.html",
+          "published": "2026-12-29 20:37（页面未注明时区）",
+          "note": "央视新闻消息"
+        }
+      ]
+    }
   ]
 }
