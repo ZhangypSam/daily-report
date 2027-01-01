@@ -17275,5 +17275,190 @@
         }
       ]
     }
+  ],
+  "2027-01-01": [
+    {
+      "title": "1. 近期榜单发现：MinerU 把扫描件和办公文档转成结构化数据",
+      "keywords": [
+        "MinerU",
+        "文档解析",
+        "OCR"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub · opendatalab/MinerU",
+          "url": "https://github.com/opendatalab/MinerU",
+          "note": "GitHub Trending 日榜第 4，采样于 2027-01-01 01:00:11 UTC，项目发布日期未据此推定",
+          "author": "opendatalab"
+        }
+      ]
+    },
+    {
+      "title": "2. 近期榜单发现：Agent Sprite Forge 用文字描述生成游戏角色与动作",
+      "keywords": [
+        "游戏美术",
+        "角色动画",
+        "智能体"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "GitHub · 0x0funky/agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "note": "GitHub Trending 日榜第 1，采样于 2027-01-01 01:00:11 UTC，项目发布日期未据此推定",
+          "author": "0x0funky"
+        }
+      ]
+    },
+    {
+      "title": "3. River 发布开放权重的基础模型 River-1-Base",
+      "keywords": [
+        "River-1-Base",
+        "开放权重",
+        "长上下文"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "River AI",
+          "url": "https://river.ai/river-1-base",
+          "published": "2026-12-31（页面未注明时区）",
+          "author": "The River AI Team"
+        },
+        {
+          "role": "辅来源",
+          "site": "Simon Willison’s Weblog",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+          "author": "Simon Willison",
+          "published": "2026-12-31 23:33:36 UTC（原站 RSS）"
+        }
+      ]
+    },
+    {
+      "title": "4. 腾讯新年全员信提出让核心业务与 AI 团队共享资源",
+      "keywords": [
+        "腾讯",
+        "全员信",
+        "AI业务"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "鞭牛士",
+          "url": "https://www.bianews.com/news/details?id=252018",
+          "published": "2026-12-31 12:38（页面未注明时区）",
+          "section": "互联网"
+        }
+      ]
+    },
+    {
+      "title": "5. Grok 5 开放测试申请，测试期 API 价格打五折",
+      "keywords": [
+        "Grok5",
+        "API定价",
+        "缓存"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "SpaceX Super Intelligence",
+          "url": "https://spacexsi.com/news/grok-5",
+          "published": "2026-12-31（页面未注明时区）"
+        },
+        {
+          "role": "辅来源",
+          "site": "Simon Willison’s Weblog",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+          "author": "Simon Willison",
+          "published": "2026-12-31 23:33:36 UTC（原站 RSS）"
+        }
+      ]
+    },
+    {
+      "title": "6. 极目新闻记录年末盘中伦敦金每盎司 3564.22 美元",
+      "keywords": [
+        "伦敦金",
+        "盘中报价",
+        "美元"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "凤凰网 · 极目新闻",
+          "url": "https://news.ifeng.com/c/8zJSHVe4NFx",
+          "published": "2026-12-31 22:23:59 UTC+8",
+          "author": "吕少峰",
+          "updated": "2026-12-31 23:48:44 UTC+8"
+        }
+      ]
+    },
+    {
+      "title": "7. 古巴国家主席提出在平等基础上与美国对话",
+      "keywords": [
+        "古巴",
+        "美国",
+        "外交对话"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "新华网",
+          "url": "https://www.news.cn/20270101/559525164f7f426a88cbc322e1db62bf/c.html",
+          "published": "2027-01-01 05:00:56（页面未注明时区）",
+          "author": "李佳旭、蒋彪"
+        }
+      ]
+    },
+    {
+      "title": "8. 中国外交部回应美国限制中国网联汽车进入市场的消息",
+      "keywords": [
+        "网联汽车",
+        "中美经贸",
+        "外交部"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "中国外交部",
+          "url": "https://www.mfa.gov.cn/web/wjdt_674879/fyrbt_674889/202612/t20261231_12089413.shtml",
+          "published": "2026-12-31 17:50（页面未注明时区）",
+          "section": "例行记者会"
+        }
+      ]
+    },
+    {
+      "title": "9. 中国制造业 PMI 升至 49.5%，生产与新订单走势分化",
+      "keywords": [
+        "制造业PMI",
+        "生产指数",
+        "新订单"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "国家统计局",
+          "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html",
+          "published": "2026-12-31 09:30（页面未注明时区）"
+        }
+      ]
+    },
+    {
+      "title": "10. 京东物流在北京推出个人短期仓储服务",
+      "keywords": [
+        "京东物流",
+        "京小仓",
+        "短期仓储"
+      ],
+      "sources": [
+        {
+          "role": "主来源",
+          "site": "第一财经",
+          "url": "https://www.yicai.com/news/103515375.html",
+          "published": "2026-12-31 14:52:39（页面未注明时区）",
+          "section": "资讯"
+        }
+      ]
+    }
   ]
 }
